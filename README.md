@@ -8,28 +8,34 @@
 
 ### GitHub
 
-· 标准格式：https://raw.githubusercontent.com/{用户名}/{仓库名}/{分支名}/{文件路径}
-· 备用格式：https://github.com/{用户名}/{仓库名}/raw/{分支名}/{文件路径}（将网页URL中的 blob 直接替换为 raw 也可）。
+标准格式：https://raw.githubusercontent.com/{用户名}/{仓库名}/{分支名}/{文件路径}
+
+备用格式：
+https://github.com/{用户名}/{仓库名}/raw/{分支名}/{文件路径}（将网页URL中的 blob 直接替换为 raw 也可）。
 
 ### Gitee（码云）
 
-· 主域名：https://gitee.com/{用户名}/{仓库名}/raw/{分支名}/{文件路径}（会自动重定向）
-· 独立域名：https://raw.giteeusercontent.com/{用户名}/{仓库名}/raw/{分支名}/{文件路径}
+主域名：https://gitee.com/{用户名}/{仓库名}/raw/{分支名}/{文件路径}（会自动重定向）
+
+独立域名：https://raw.giteeusercontent.com/{用户名}/{仓库名}/raw/{分支名}/{文件路径}
 
 ### GitCode（AtomGit）
 
-· 静态资源域名（推荐）：https://raw.gitcode.com/{owner}/{repo}/raw/{分支或Commit}/{文件路径}
-· API 接口格式：https://api.gitcode.com/api/v5/repos/{owner}/{repo}/raw/{文件路径}?ref={分支}
-· 备用域名：如果 raw.gitcode.com 被拦截，可尝试将域名替换为 raw.atomgit.com。
+静态资源域名（推荐）：https://raw.gitcode.com/{owner}/{repo}/raw/{分支或Commit}/{文件路径}
+
+API 接口格式：https://api.gitcode.com/api/v5/repos/{owner}/{repo}/raw/{文件路径}?ref={分支}
+
+备用域名：如果 raw.gitcode.com 被拦截，可尝试将域名替换为 raw.atomgit.com。
 
 ### GitLab（含自建实例）
 
-· 标准格式：https://{GitLab域名}/{用户名}/{仓库名}/-/raw/{分支名}/{文件路径}
-· 注意：路径中必须包含 /-/，这是 GitLab 的固定格式。
+标准格式：https://{GitLab域名}/{用户名}/{仓库名}/-/raw/{分支名}/{文件路径}
+
+注意：路径中必须包含 /-/，这是 GitLab 的固定格式。
 
 ### Bitbucket
 
-· 标准格式：https://bitbucket.org/{workspace}/{repo}/raw/{分支或Commit}/{文件路径}。
+标准格式：https://bitbucket.org/{workspace}/{repo}/raw/{分支或Commit}/{文件路径}。
 
 ---
 
@@ -70,12 +76,15 @@ https://{你的自定义域名或Bucket域名}/{文件完整路径}
 ### OneDrive
 
 方法一：通过网页版“详细信息”面板复制路径字段（Path）。
+
 方法二：将分享链接进行 URL 编码，拼接到 API 模板 https://api.onedrive.com/v1.0/shares/u!{编码后的链接}/root/content 后。
 
 ---
 
 ## 📝 通用注意事项
 
-1. 私有仓库：上述格式大多针对公开仓库。如果是私有仓库，通常需要生成个人访问令牌（PAT） 并附加在请求中才能访问。
-2. 同步延迟：CDN 和镜像服务（如 jsDelivr）存在缓存，刚推送的文件可能无法立即通过加速链接获取最新版本。
-3. GitCode 的 WAF：raw.gitcode.com 域名有时会对特定文件类型（如脚本）触发安全拦截（WAF），如果遇到 418 等错误，可以尝试更换为 api.gitcode.com 的接口格式。
+私有仓库：上述格式大多针对公开仓库。如果是私有仓库，通常需要生成个人访问令牌（PAT） 并附加在请求中才能访问。
+
+同步延迟：CDN 和镜像服务（如 jsDelivr）存在缓存，刚推送的文件可能无法立即通过加速链接获取最新版本。
+
+GitCode 的 WAF：raw.gitcode.com 域名有时会对特定文件类型（如脚本）触发安全拦截（WAF），如果遇到 418 等错误，可以尝试更换为 api.gitcode.com 的接口格式。
