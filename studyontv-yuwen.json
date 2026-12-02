@@ -2,14 +2,14 @@
   "version": 2,
   "items": [
     {
-      "id": "q_yw_new_01",
+      "id": "q_yw_pure_01",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
       "q": "下列词语中，加点字注音完全正确的一项是？",
       "type": "single",
-      "tip": "A项莅临为lì；C项着落为zhuó；D项咄咄逼人为duō。B项粗犷为guǎng，正确。",
-      "a": ["莅临（wèi）", "粗犷（guǎng）", "着落（zháo）", "咄咄逼人（duō）"],
+      "tip": "A项莅临为li；C项着落为zhuo；D项咄咄逼人为duo。B项粗犷为guang，正确。",
+      "a": ["莅临（wei）", "粗犷（guang）", "着落（zhao）", "咄咄逼人（duo）"],
       "k": 1,
       "bank": "提分题库",
       "image": "",
@@ -19,7 +19,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_02",
+      "id": "q_yw_pure_02",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
@@ -36,7 +36,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_03",
+      "id": "q_yw_pure_03",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -53,7 +53,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_04",
+      "id": "q_yw_pure_04",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
@@ -70,7 +70,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_05",
+      "id": "q_yw_pure_05",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -87,14 +87,14 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_06",
+      "id": "q_yw_pure_06",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
       "q": "下列加点文言词语解释有误的一项是？",
       "type": "single",
       "tip": "C项元方入门不顾的顾是回头看，不是照顾。",
-      "a": ["太丘舍去（去：离开）", "相委而去（委：舍弃）", "元方入门不顾（顾：照顾）", "下车引之（引：拉，牵拉）"],
+      "a": ["太丘舍去，去指离开", "相委而去，委指舍弃", "元方入门不顾，顾指照顾", "下车引之，引指拉，牵拉"],
       "k": 2,
       "bank": "提分题库",
       "image": "",
@@ -104,7 +104,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_07",
+      "id": "q_yw_pure_07",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 4,
@@ -121,7 +121,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_08",
+      "id": "q_yw_pure_08",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -138,7 +138,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_09",
+      "id": "q_yw_pure_09",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 4,
@@ -155,7 +155,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_10",
+      "id": "q_yw_pure_10",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -172,7 +172,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_11",
+      "id": "q_yw_pure_11",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -189,7 +189,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_12",
+      "id": "q_yw_pure_12",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -206,7 +206,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_13",
+      "id": "q_yw_pure_13",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -223,7 +223,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_14",
+      "id": "q_yw_pure_14",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 4,
@@ -241,7 +241,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_15",
+      "id": "q_yw_pure_15",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -259,7 +259,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_16",
+      "id": "q_yw_pure_16",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 4,
@@ -277,7 +277,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_17",
+      "id": "q_yw_pure_17",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
@@ -294,7 +294,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_18",
+      "id": "q_yw_pure_18",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -311,7 +311,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_19",
+      "id": "q_yw_pure_19",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
@@ -328,7 +328,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_20",
+      "id": "q_yw_pure_20",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -345,7 +345,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_21",
+      "id": "q_yw_pure_21",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -362,7 +362,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_22",
+      "id": "q_yw_pure_22",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -379,7 +379,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_23",
+      "id": "q_yw_pure_23",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
@@ -396,11 +396,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_24",
+      "id": "q_yw_pure_24",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "海日生残夜，____。",
+      "q": "海日生残夜的下一句是？",
       "type": "text",
       "tip": "王湾次北固山下。",
       "answers": ["江春入旧年"],
@@ -414,11 +414,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_25",
+      "id": "q_yw_pure_25",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "夕阳西下，____。",
+      "q": "夕阳西下的下一句是？",
       "type": "text",
       "tip": "马致远天净沙秋思，注意涯字写法。",
       "answers": ["断肠人在天涯"],
@@ -432,11 +432,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_26",
+      "id": "q_yw_pure_26",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "水何澹澹，____。",
+      "q": "水何澹澹的下一句是？",
       "type": "text",
       "tip": "曹操观沧海，竦峙易错。",
       "answers": ["山岛竦峙"],
@@ -450,11 +450,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_27",
+      "id": "q_yw_pure_27",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "诫子书中静以修身的下一句是____。",
+      "q": "诫子书中静以修身的下一句是？",
       "type": "text",
       "tip": "俭以养德。",
       "answers": ["俭以养德"],
@@ -468,11 +468,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_28",
+      "id": "q_yw_pure_28",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "夜雨寄北中何当共剪西窗烛的下一句是____。",
+      "q": "夜雨寄北中何当共剪西窗烛的下一句是？",
       "type": "text",
       "tip": "却话巴山夜雨时。",
       "answers": ["却话巴山夜雨时"],
@@ -486,11 +486,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_29",
+      "id": "q_yw_pure_29",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "论语中阐述学习与思考辩证关系的句子是学而不思则罔，____。",
+      "q": "论语中阐述学习与思考辩证关系的句子是学而不思则罔，下一句是？",
       "type": "text",
       "tip": "思而不学则殆。",
       "answers": ["思而不学则殆"],
@@ -504,11 +504,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_30",
+      "id": "q_yw_pure_30",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "论语中强调兴趣对于学习的重要性的句子是知之者不如好之者，____。",
+      "q": "论语中强调兴趣对于学习的重要性的句子是知之者不如好之者，下一句是？",
       "type": "text",
       "tip": "好之者不如乐之者。",
       "answers": ["好之者不如乐之者"],
@@ -522,14 +522,14 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_31",
+      "id": "q_yw_pure_31",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
-      "q": "从百草园到三味书屋选自鲁迅的散文集____。",
+      "q": "从百草园到三味书屋选自鲁迅的散文集？",
       "type": "text",
       "tip": "朝花夕拾。",
-      "answers": ["朝花夕拾", "《朝花夕拾》"],
+      "answers": ["朝花夕拾"],
       "bank": "提分题库",
       "image": "",
       "audio": "",
@@ -540,11 +540,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_32",
+      "id": "q_yw_pure_32",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
-      "q": "世说新语是南朝宋____组织编写的。",
+      "q": "世说新语是南朝宋谁组织编写的？",
       "type": "text",
       "tip": "刘义庆。",
       "answers": ["刘义庆"],
@@ -558,14 +558,14 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_33",
+      "id": "q_yw_pure_33",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "穿井得一人选自____。",
+      "q": "穿井得一人选自哪部著作？",
       "type": "text",
       "tip": "吕氏春秋。",
-      "answers": ["吕氏春秋", "《吕氏春秋》"],
+      "answers": ["吕氏春秋"],
       "bank": "提分题库",
       "image": "",
       "audio": "",
@@ -576,14 +576,14 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_34",
+      "id": "q_yw_pure_34",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "杞人忧天选自____。",
+      "q": "杞人忧天选自哪部著作？",
       "type": "text",
       "tip": "列子。",
-      "answers": ["列子", "《列子》"],
+      "answers": ["列子"],
       "bank": "提分题库",
       "image": "",
       "audio": "",
@@ -594,14 +594,14 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_35",
+      "id": "q_yw_pure_35",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "狼选自清代蒲松龄的____。",
+      "q": "狼选自清代蒲松龄的哪部作品集？",
       "type": "text",
       "tip": "聊斋志异。",
-      "answers": ["聊斋志异", "《聊斋志异》"],
+      "answers": ["聊斋志异"],
       "bank": "提分题库",
       "image": "",
       "audio": "",
@@ -612,7 +612,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_36",
+      "id": "q_yw_pure_36",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -630,7 +630,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_37",
+      "id": "q_yw_pure_37",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 4,
@@ -648,7 +648,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_38",
+      "id": "q_yw_pure_38",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -666,7 +666,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_39",
+      "id": "q_yw_pure_39",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 4,
@@ -684,7 +684,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_40",
+      "id": "q_yw_pure_40",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -702,7 +702,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_41",
+      "id": "q_yw_pure_41",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
@@ -719,7 +719,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_42",
+      "id": "q_yw_pure_42",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -736,7 +736,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_43",
+      "id": "q_yw_pure_43",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -753,7 +753,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_44",
+      "id": "q_yw_pure_44",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -770,7 +770,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_45",
+      "id": "q_yw_pure_45",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
@@ -787,11 +787,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_46",
+      "id": "q_yw_pure_46",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
-      "q": "春的作者是____。",
+      "q": "春的作者是？",
       "type": "text",
       "tip": "朱自清。",
       "answers": ["朱自清"],
@@ -805,11 +805,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_47",
+      "id": "q_yw_pure_47",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
-      "q": "济南的冬天的作者是____。",
+      "q": "济南的冬天的作者是？",
       "type": "text",
       "tip": "老舍。",
       "answers": ["老舍"],
@@ -823,11 +823,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_48",
+      "id": "q_yw_pure_48",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 3,
-      "q": "动物笑谈的作者康拉德劳伦兹是____（国家）动物行为学家。",
+      "q": "动物笑谈的作者康拉德劳伦兹是哪个国家的动物行为学家？",
       "type": "text",
       "tip": "奥地利。",
       "answers": ["奥地利"],
@@ -841,11 +841,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_49",
+      "id": "q_yw_pure_49",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
-      "q": "皇帝的新装的作者是丹麦作家____。",
+      "q": "皇帝的新装的作者是丹麦作家？",
       "type": "text",
       "tip": "安徒生。",
       "answers": ["安徒生"],
@@ -859,11 +859,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_new_50",
+      "id": "q_yw_pure_50",
       "subject": "语文",
       "level": "七年级",
       "difficulty": 2,
-      "q": "从百草园到三味书屋中，鲁迅在三味书屋的先生是____。",
+      "q": "从百草园到三味书屋中，鲁迅在三味书屋的先生是谁？",
       "type": "text",
       "tip": "寿镜吾。",
       "answers": ["寿镜吾", "寿镜吾先生"],
