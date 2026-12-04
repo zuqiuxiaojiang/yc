@@ -9,32 +9,6 @@
       "audio": "",
       "language": "zh-CN",
       "enabled": true,
-      "id": "q_fdeb6833-2c3e-460c-ad50-7b902d29203a",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音有误的一项是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：“应和”的“和”应读 hè，表示声音相应，此处标 hé 有误。",
-      "a": [
-        "酝酿（niàng）",
-        "黄晕（yùn）",
-        "应和（hé）",
-        "抖擞（sǒu）"
-      ],
-      "k": 3
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
       "id": "q_0d31fafa-caa9-4037-b1c1-2815575e4178",
       "stats": {
         "presented": 0,
@@ -51,113 +25,6 @@
         "迫不急待",
         "静墨"
       ],
-      "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_3e691f21-60b1-43e8-9de9-c0056212e1cb",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：着zhuó、贮zhù、澄chéng三项注音正确；“吝啬”应读 lìn，标 lìng 有误。",
-      "a": [
-        "着落（zhuó）",
-        "贮蓄（zhù）",
-        "澄清（chéng）",
-        "吝啬（lìng）"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        2
-      ],
-      "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_3388aa59-a07e-4aad-b6ec-798f8b3a0a1c",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "“粗犷”的“犷”正确读音是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：“犷”读 guǎng，意为粗野、豪放，常被误读为 kuàng。",
-      "a": [
-        "kuàng",
-        "guǎng",
-        "guāng",
-        "kàng"
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_34fdac0a-e959-46f5-9a0f-8d917dfae0d4",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音有误的一项是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：“静谧”的“谧”读 mì，B项标 bì 有误。",
-      "a": [
-        "莅临（lì）",
-        "静谧（bì）",
-        "屋檐（yán）",
-        "娇媚（mèi）"
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_5b7f2eef-7e2e-45ff-a49e-a10882f24854",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "根据拼音写词语：dǒu sǒu（ ）",
-      "type": "text",
-      "difficulty": 1,
-      "tip": "解析：抖擞，振作、奋发。",
-      "answers": [
-        "抖擞"
-      ],
-      "a": [],
       "k": 0
     },
     {
@@ -462,37 +329,6 @@
       "audio": "",
       "language": "zh-CN",
       "enabled": true,
-      "id": "q_5cdabc82-b126-4c59-b188-c8b0db69efaa",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：悴cuì、诀jué、侍shì三项注音正确；“瘫痪”应读 tān，标 tàn 有误。",
-      "a": [
-        "瘫痪（tàn）",
-        "憔悴（cuì）",
-        "诀别（jué）",
-        "侍弄（shì）"
-      ],
-      "correctIndices": [
-        1,
-        2,
-        3
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
       "id": "q_ec9eaf0d-6692-483e-a2e5-b94156e0d516",
       "stats": {
         "presented": 0,
@@ -557,37 +393,6 @@
         "莫怀戚"
       ],
       "a": [],
-      "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_d1bbe826-b9cc-46ff-9780-ed783896aa4a",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：霎shà、歧qí、决jué三项注音正确；“粼粼”应读 lín，标 lǐn 有误。",
-      "a": [
-        "一霎（shà）",
-        "分歧（qí）",
-        "粼粼（lǐn）",
-        "取决（jué）"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
       "k": 0
     },
     {
@@ -774,37 +579,6 @@
       "audio": "",
       "language": "zh-CN",
       "enabled": true,
-      "id": "q_b440031f-5699-4d61-9a44-6e56f1752d7b",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：凿záo、攒cuán、秕bǐ三项注音正确；“菜畦”应读 qí，标 wǎ 有误。",
-      "a": [
-        "确凿（záo）",
-        "菜畦（wǎ）",
-        "攒成（cuán）",
-        "秕谷（bǐ）"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
-      ],
-      "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
       "id": "q_3233a0a0-49c6-4eb0-9bf1-b643296035ef",
       "stats": {
         "presented": 0,
@@ -846,32 +620,6 @@
         "错误"
       ],
       "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_fb096032-e960-4ed0-b122-4b8154aa5cf5",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音有误的一项是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：“奥秘”的“奥”读 ào，D项标 òu 有误。",
-      "a": [
-        "搓捻（niǎn）",
-        "绽开（zhàn）",
-        "惭愧（cán）",
-        "奥秘（òu）"
-      ],
-      "k": 3
     },
     {
       "subject": "语文",
@@ -1053,58 +801,6 @@
       "audio": "",
       "language": "zh-CN",
       "enabled": true,
-      "id": "q_192f6acd-12c5-4666-bd8a-f22d4cf8450d",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "“好之者不如乐之者”中“好”的读音和意思分别是（ ）",
-      "type": "single",
-      "difficulty": 3,
-      "tip": "解析：好，读 hào，动词，喜爱。爱好它的人不如以它为乐的人。",
-      "a": [
-        "hǎo，好坏",
-        "hào，喜爱",
-        "hào，好的",
-        "hǎo，爱好"
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_8c8b0fb8-da50-4908-bb57-e406e398d831",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音有误的一项是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：“狭隘”的“隘”读 ài，B项标 yì 有误。",
-      "a": [
-        "殉职（xùn）",
-        "狭隘（yì）",
-        "热忱（chén）",
-        "拈轻怕重（niān）"
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
       "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
       "stats": {
         "presented": 0,
@@ -1155,37 +851,6 @@
       "audio": "",
       "language": "zh-CN",
       "enabled": true,
-      "id": "q_a9707adb-9922-4e8a-bf3e-6d0e47db4b98",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：慨kǎi、篷péng、寡guǎ三项注音正确；“废墟”应读 xū，标 xù 有误。",
-      "a": [
-        "慷慨（kǎi）",
-        "废墟（xù）",
-        "帐篷（péng）",
-        "沉默寡言（guǎ）"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
-      ],
-      "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
       "id": "q_4b676101-47d0-491b-9a8f-f1cb79aa88c7",
       "stats": {
         "presented": 0,
@@ -1198,56 +863,6 @@
       "tip": "解析：让·乔诺，法国作家，本文又名《种树的男人》。",
       "answers": [
         "让·乔诺"
-      ],
-      "a": [],
-      "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_3689ef53-345d-403a-a354-e554d92c1e44",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "“刨根问底”中“刨”的正确读音是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：刨，读 páo，意为追究底细。",
-      "a": [
-        "bào",
-        "páo",
-        "pāo",
-        "bāo"
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_129a3a83-c554-44d3-8461-533e4e19c3da",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "《走一步，再走一步》中“参差不齐”的“参差”读音为____。",
-      "type": "text",
-      "difficulty": 2,
-      "tip": "解析：参差，形容长短、高低不齐，读 cēn cī。",
-      "answers": [
-        "cēn cī"
       ],
       "a": [],
       "k": 0
@@ -1358,32 +973,6 @@
       "audio": "",
       "language": "zh-CN",
       "enabled": true,
-      "id": "q_f2c32a29-a5e5-4c58-9be1-39950d1a9bec",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音有误的一项是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：“蜷伏”的“蜷”应读 quán，B项标 juǎn 有误。",
-      "a": [
-        "怂恿（yǒng）",
-        "蜷伏（juǎn）",
-        "惩戒（chéng）",
-        "叮嘱（dīng）"
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
       "id": "q_43ec6298-455d-42e4-88d4-716ca31188b5",
       "stats": {
         "presented": 0,
@@ -1399,37 +988,6 @@
         "鲁迅，对猫的厌恶",
         "老舍，对猫的喜爱",
         "郭沫若，对自然的赞美"
-      ],
-      "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_e6d02353-cf6f-460b-99a0-e1dd7ff8ede8",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "下列加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：蹒pán、俯fǔ、奕yì三项注音正确；“余晖”应读 huī，标 huì 有误。",
-      "a": [
-        "蹒跚（pán）",
-        "余晖（huì）",
-        "俯冲（fǔ）",
-        "神采奕奕（yì）"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
       ],
       "k": 0
     },
@@ -1593,32 +1151,6 @@
       "audio": "",
       "language": "zh-CN",
       "enabled": true,
-      "id": "q_b7a7f778-1318-4402-93a9-db6ebaa56184",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "“随声附和”中“和”的读音是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：和，读 hè，声音相应。随声附和指别人说什么就跟着说什么。",
-      "a": [
-        "hé",
-        "hè",
-        "huó",
-        "huò"
-      ],
-      "k": 1
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
       "id": "q_46b2bd6d-ca3d-43f4-a78e-35b5466c3c2f",
       "stats": {
         "presented": 0,
@@ -1708,32 +1240,6 @@
       ],
       "a": [],
       "k": 0
-    },
-    {
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "enabled": true,
-      "id": "q_84eecc49-d9ea-40b6-9515-8fec307af4b1",
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      },
-      "q": "“莽莽榛榛”中“榛”的读音是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：榛，读 zhēn，形容草木丛生的样子。",
-      "a": [
-        "qín",
-        "zhēn",
-        "jīn",
-        "zēn"
-      ],
-      "k": 1
     },
     {
       "subject": "语文",
