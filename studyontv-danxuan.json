@@ -292,6 +292,210 @@
       }
     },
     {
+      "q": "《论语》是记录孔子及其弟子言行的一部书，属于家经典，与《大学》《中庸》《孟子》合称（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：《论语》属儒家经典，与《大学》《中庸》《孟子》合称“四书”。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "四书",
+        "五经",
+        "六艺",
+        "十三经"
+      ],
+      "k": 0,
+      "id": "q_9b678a50-57ff-4e33-9b7c-095d9c97c596",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“人不知而不愠”中“愠”的意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：愠，生气、恼怒。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "生气、恼怒",
+        "温暖",
+        "蕴含",
+        "晕倒"
+      ],
+      "k": 0,
+      "id": "q_db7f2cf4-7dc5-41b4-96a6-57eca8399455",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《纪念白求恩》的作者是（ ）",
+      "type": "single",
+      "difficulty": 1,
+      "tip": "解析：毛泽东于1939年写下此文，悼念国际主义战士白求恩。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "毛泽东",
+        "周恩来",
+        "朱德",
+        "邓小平"
+      ],
+      "k": 0,
+      "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“非淡泊无以明志”中“明志”的意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：明志，使志向明确、坚定。不追求名利才能坚定志向。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "明确、坚定志向",
+        "名字响亮",
+        "明亮的志向",
+        "表明身份"
+      ],
+      "k": 0,
+      "id": "q_2a7115b4-1c1e-4137-954e-246f416e1c28",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《猫》的作者及其主要表达的情感是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：郑振铎《猫》，因误判第三只猫而棒打它，真相大白后深感自责愧疚。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "郑振铎，对第三只猫冤死的自责",
+        "鲁迅，对猫的厌恶",
+        "老舍，对猫的喜爱",
+        "郭沫若，对自然的赞美"
+      ],
+      "k": 0,
+      "id": "q_43ec6298-455d-42e4-88d4-716ca31188b5",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《动物笑谈》的作者是奥地利动物行为学家（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：康拉德·劳伦兹，《动物笑谈》选自科普作品《所罗门王的指环》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "康拉德·劳伦兹",
+        "让·乔诺",
+        "法布尔",
+        "布封"
+      ],
+      "k": 0,
+      "id": "q_da3183aa-71a3-401d-a61e-a9e3e8b7dee8",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《狼》的作者是清代文学家（ ）",
+      "type": "single",
+      "difficulty": 1,
+      "tip": "解析：蒲松龄，世称聊斋先生，著有文言小说集《聊斋志异》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "蒲松龄",
+        "纪昀",
+        "吴敬梓",
+        "曹雪芹"
+      ],
+      "k": 0,
+      "id": "q_a5a5e760-ab4c-449b-9dee-6bc33f5f5e08",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+
+    {
       "q": "下列句子朗读停顿划分正确的一项是（ ）",
       "type": "single",
       "difficulty": 3,
