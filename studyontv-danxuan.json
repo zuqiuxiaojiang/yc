@@ -609,35 +609,6 @@
         "correct": 0,
         "lastCorrect": null
       }
-    },
-    {
-      "q": "下列句子朗读停顿划分正确的一项是（ ）",
-      "type": "single",
-      "difficulty": 3,
-      "tip": "解析：“学而不思”是条件，“则罔”是结果，其间应停顿，A正确。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "学而不思／则罔",
-        "学／而不思则／罔",
-        "学而不／思则罔",
-        "学而／不思则／罔"
-      ],
-      "k": 0,
-      "id": "q_8342e117-8d90-41ca-ad4d-27428cbb528b",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
     }
   ]
 }
