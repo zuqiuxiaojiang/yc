@@ -118,33 +118,6 @@
       }
     },
     {
-      "q": "《天净沙·秋思》中“小桥流水人家”以乐景衬哀情，反衬出游子的孤寂愁苦。（ ）",
-      "type": "boolean",
-      "difficulty": 3,
-      "tip": "解析：正确。温馨景象反而更衬“断肠人在天涯”的悲凉。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 0,
-      "id": "q_76578e24-bfdf-45e1-8404-97e394977097",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
       "q": "下列词语书写有误的一项是（ ）",
       "type": "single",
       "difficulty": 2,
@@ -165,33 +138,6 @@
       ],
       "k": 2,
       "id": "q_ec9eaf0d-6692-483e-a2e5-b94156e0d516",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《秋天的怀念》的作者是史铁生。（ ）",
-      "type": "boolean",
-      "difficulty": 1,
-      "tip": "解析：正确。史铁生，代表作《我与地坛》《务虚笔记》。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 0,
-      "id": "q_84ccb867-9e79-4e9f-8bd2-0ee4ab493351",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -317,33 +263,6 @@
       }
     },
     {
-      "q": "“陈太丘与友期行”中“期”的意思是“日期”。（ ）",
-      "type": "boolean",
-      "difficulty": 2,
-      "tip": "解析：错误。“期”意为约定，不是日期。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 1,
-      "id": "q_cd97d9f0-e906-4514-a8cb-3ff0b08dad41",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
       "q": "《从百草园到三味书屋》的作者是（ ）",
       "type": "single",
       "difficulty": 1,
@@ -364,60 +283,6 @@
       ],
       "k": 1,
       "id": "q_3233a0a0-49c6-4eb0-9bf1-b643296035ef",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《从百草园到三味书屋》选自鲁迅的小说集《呐喊》。（ ）",
-      "type": "boolean",
-      "difficulty": 2,
-      "tip": "解析：错误。本文选自回忆性散文集《朝花夕拾》。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 1,
-      "id": "q_4b040f5d-3f9d-4bc9-8f7b-01f682bb9b57",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "“不求甚解”在《再塑生命的人》中指读书只求领会要旨，不在字句上花工夫。（ ）",
-      "type": "boolean",
-      "difficulty": 3,
-      "tip": "解析：正确。文中用其本义，指只求了解大意，不作深入探究。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 0,
-      "id": "q_d7178cad-6d82-4f39-b0ac-46958b82ea5e",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -505,60 +370,6 @@
       ],
       "k": 0,
       "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "“麻木不仁”在文中是褒义词，赞美白求恩对工作极端负责。（ ）",
-      "type": "boolean",
-      "difficulty": 2,
-      "tip": "解析：错误。“麻木不仁”是批评一些人对外界事物漠不关心，含贬义。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 1,
-      "id": "q_427a931e-edbb-4365-9133-302c023543dd",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《诫子书》是诸葛亮写给儿子的一封家书。（ ）",
-      "type": "boolean",
-      "difficulty": 1,
-      "tip": "解析：正确。《诫子书》是诸葛亮劝勉儿子诸葛瞻修身立志的家书。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 0,
-      "id": "q_451259d0-1673-4a9c-8b2e-c8dfcc5fa0ad",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -742,60 +553,6 @@
       }
     },
     {
-      "q": "“乃悟前狼假寐”中“寐”的意思是“醒来”。（ ）",
-      "type": "boolean",
-      "difficulty": 2,
-      "tip": "解析：错误。寐，睡觉。假寐即假装睡觉。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 1,
-      "id": "q_e4457690-33a2-4714-a0b2-0c643a4d21a1",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《皇帝的新装》最后是一个小孩说出了皇帝什么也没穿的真相。（ ）",
-      "type": "boolean",
-      "difficulty": 1,
-      "tip": "解析：正确。小孩天真的话揭穿了骗子设下的骗局。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 0,
-      "id": "q_19cd254c-c5f7-43ce-b8a0-92d78ab0a466",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
       "q": "《天上的街市》中作者由地上的街灯联想到天上的明星，运用的手法是（ ）",
       "type": "single",
       "difficulty": 2,
@@ -854,33 +611,6 @@
       }
     },
     {
-      "q": "“杞人忧天”比喻不必要的或缺乏根据的忧虑和担心。（ ）",
-      "type": "boolean",
-      "difficulty": 2,
-      "tip": "解析：正确。该成语出自《列子·天瑞》。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 0,
-      "id": "q_a942d728-48b6-4ee5-877d-f28ebff3e3de",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
       "q": "下列作品与作者对应正确的有（ ）",
       "type": "multiple",
       "difficulty": 2,
@@ -906,33 +636,6 @@
       ],
       "k": 0,
       "id": "q_0c7e7927-1a3c-43f6-b5d0-d570dcfd58eb",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《论语》《孟子》《大学》《中庸》合称“四书”。（ ）",
-      "type": "boolean",
-      "difficulty": 2,
-      "tip": "解析：正确。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
-      "k": 0,
-      "id": "q_bee18342-c6c1-4fa8-8869-c39a522d9da6",
       "enabled": true,
       "stats": {
         "presented": 0,
