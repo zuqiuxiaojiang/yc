@@ -2,10 +2,10 @@
   "version": 2,
   "items": [
     {
-      "q": "《猫》的作者及其主要表达的情感是（ ）",
+      "q": "“人不知而不愠”中“愠”的意思是（ ）",
       "type": "single",
       "difficulty": 2,
-      "tip": "解析：郑振铎《猫》，因误判第三只猫而棒打它，真相大白后深感自责愧疚。",
+      "tip": "解析：愠，生气、恼怒。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -15,13 +15,13 @@
       "listen": "",
       "language": "zh-CN",
       "a": [
-        "郑振铎，对第三只猫冤死的自责",
-        "鲁迅，对猫的厌恶",
-        "老舍，对猫的喜爱",
-        "郭沫若，对自然的赞美"
+        "生气、恼怒",
+        "温暖",
+        "蕴含",
+        "晕倒"
       ],
       "k": 0,
-      "id": "q_43ec6298-455d-42e4-88d4-716ca31188b5",
+      "id": "q_db7f2cf4-7dc5-41b4-96a6-57eca8399455",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -31,39 +31,10 @@
       }
     },
     {
-      "q": "《动物笑谈》的作者是奥地利动物行为学家（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：康拉德·劳伦兹，《动物笑谈》选自科普作品《所罗门王的指环》。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "康拉德·劳伦兹",
-        "让·乔诺",
-        "法布尔",
-        "布封"
-      ],
-      "k": 0,
-      "id": "q_da3183aa-71a3-401d-a61e-a9e3e8b7dee8",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《狼》的作者是清代文学家（ ）",
+      "q": "《纪念白求恩》的作者是（ ）",
       "type": "single",
       "difficulty": 1,
-      "tip": "解析：蒲松龄，世称聊斋先生，著有文言小说集《聊斋志异》。",
+      "tip": "解析：毛泽东于1939年写下此文，悼念国际主义战士白求恩。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -73,13 +44,13 @@
       "listen": "",
       "language": "zh-CN",
       "a": [
-        "蒲松龄",
-        "纪昀",
-        "吴敬梓",
-        "曹雪芹"
+        "毛泽东",
+        "周恩来",
+        "朱德",
+        "邓小平"
       ],
       "k": 0,
-      "id": "q_a5a5e760-ab4c-449b-9dee-6bc33f5f5e08",
+      "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -89,68 +60,10 @@
       }
     },
     {
-      "q": "“苫蔽成丘”中“苫蔽”的意思是（ ）",
-      "type": "single",
-      "difficulty": 3,
-      "tip": "解析：苫蔽，覆盖、遮蔽。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "覆盖、遮蔽",
-        "铲除",
-        "闪避",
-        "闪烁"
-      ],
-      "k": 0,
-      "id": "q_79b296a2-cf3d-475b-bd86-a96595696105",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "“其一犬坐于前”中“犬”的用法是（ ）",
-      "type": "single",
-      "difficulty": 3,
-      "tip": "解析：犬，名词作状语，像狗一样（坐着）。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "名词作状语，像狗一样",
-        "名词作动词",
-        "形容词",
-        "使动用法"
-      ],
-      "k": 0,
-      "id": "q_cf6668d2-d6dd-428c-afcd-cf388e4ed17d",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《天上的街市》中作者由地上的街灯联想到天上的明星，运用的手法是（ ）",
+      "q": "“非淡泊无以明志”中“明志”的意思是（ ）",
       "type": "single",
       "difficulty": 2,
-      "tip": "解析：由街灯想到明星属于联想；诗中“天上的街市”则是想象。",
+      "tip": "解析：明志，使志向明确、坚定。不追求名利才能坚定志向。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -160,42 +73,13 @@
       "listen": "",
       "language": "zh-CN",
       "a": [
-        "比喻",
-        "联想",
-        "夸张",
-        "排比"
+        "明确、坚定志向",
+        "名字响亮",
+        "明亮的志向",
+        "表明身份"
       ],
-      "k": 1,
-      "id": "q_b5647291-46ab-4cbc-a405-1ec0fa5b692c",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "《穿井得一人》中“得一人之使”的“使”意思是（ ）",
-      "type": "single",
-      "difficulty": 3,
-      "tip": "解析：使，使唤、劳力。打井后节省一个人的劳力，并非从井里挖出一个人。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "使用",
-        "使唤、劳力",
-        "派遣",
-        "即使"
-      ],
-      "k": 1,
-      "id": "q_612d50a3-35ee-469a-9c8a-143441ff37c1",
+      "k": 0,
+      "id": "q_2a7115b4-1c1e-4137-954e-246f416e1c28",
       "enabled": true,
       "stats": {
         "presented": 0,
