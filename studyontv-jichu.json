@@ -2,133 +2,2141 @@
   "version": 2,
   "items": [
     {
-      "q": "单选题",
+      "q": "下列词语中没有错别字的一项是（ ）",
       "type": "single",
-      "difficulty": 1,
-      "tip": "解析：点击左侧字母标记正确答案。",
-      "subject": "科目",
-      "level": "年级",
-      "bank": "题库名称",
-      "image": "",
-      "audio": "",
-      "language": "zh-CN",
-      "a": [
-        "选项 A",
-        "选项 B",
-        "选项 C",
-        "选项 D"
-      ],
-      "k": 0,
-      "id": "q_426b7885-aa27-4ee0-969b-1536bef84009",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
-    },
-    {
-      "q": "多选题",
-      "type": "multiple",
       "difficulty": 2,
-      "tip": "解析：点击左侧字母标记所有正确答案。",
-      "subject": "科目",
-      "level": "年级",
-      "bank": "题库名称",
+      "tip": "解析：正确写法为“花枝招展”“迫不及待”“静默”，只有“呼朋引伴”书写完全正确。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
+      "images": [],
       "audio": "",
+      "listen": "",
       "language": "zh-CN",
-      "id": "q_7b9e82d9-71ef-41c8-8711-cd4009f9dc02",
       "a": [
-        "选项 A",
-        "选项 B",
-        "选项 C",
-        "选项 D"
+        "呼朋引伴",
+        "花支招展",
+        "迫不急待",
+        "静墨"
       ],
-      "correctIndices": [
-        0,
-        1
+      "k": 0,
+      "id": "q_0d31fafa-caa9-4037-b1c1-2815575e4178",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《春》的作者是现代散文家、诗人、学者____（填人名）。",
+      "type": "text",
+      "difficulty": 1,
+      "tip": "解析：朱自清，字佩弦，代表作《春》《背影》《荷塘月色》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "朱自清"
       ],
+      "id": "q_fedfc461-c9db-4312-9ad9-549e0e85a5bd",
+      "a": [],
       "k": 0,
       "enabled": true,
       "stats": {
         "presented": 0,
         "answered": 0,
-        "correct": 0
+        "correct": 0,
+        "lastCorrect": null
       }
     },
     {
-      "q": "判断题",
+      "q": "《观沧海》中描写海水荡漾、山岛挺立的句子是“水何澹澹，____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：澹澹形容水波荡漾，竦峙意为高高挺立。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "山岛竦峙"
+      ],
+      "id": "q_874baae5-8875-40ef-b6d4-23129140c5f9",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《观沧海》的作者是东汉末年政治家、军事家、诗人____。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：曹操，字孟德，诗风慷慨悲壮，此诗为四言乐府诗。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "曹操"
+      ],
+      "id": "q_bc13486c-17b6-47a4-90d6-258ad9c8190c",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《观沧海》从体裁上看是一首（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：《观沧海》是四言乐府诗，选自《乐府诗集》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "五言律诗",
+        "四言乐府诗",
+        "七言绝句",
+        "词"
+      ],
+      "k": 1,
+      "id": "q_113011ad-aab1-4ade-989e-74390fdefca9",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《闻王昌龄左迁龙标遥有此寄》中借明月寄托思念的句子是“我寄愁心与明月，____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：把明月拟人化，寄托对友人的关切与同情。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "随君直到夜郎西"
+      ],
+      "id": "q_520b4d08-28fb-4d14-adec-6cb221fbce20",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“左迁”在文中的意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：古人以右为尊，“左迁”即降职、贬官。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "升官",
+        "贬官、降职",
+        "调任",
+        "离职"
+      ],
+      "k": 1,
+      "id": "q_86bd1d74-0a53-4337-8ebc-24a54e158e3a",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《次北固山下》中蕴含新旧交替哲理的名句是“____，江春入旧年”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：海日生于残夜、江春入于旧年，说明新事物孕育于旧事物之中。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "海日生残夜"
+      ],
+      "id": "q_fc16c40b-c2c8-4776-81c4-b6a2639d387e",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《次北固山下》的作者是唐代诗人（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：《次北固山下》作者为王湾，“次”意为停宿。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "王湾",
+        "王勃",
+        "王维",
+        "王之涣"
+      ],
+      "k": 0,
+      "id": "q_bc4c9112-ad3c-48b7-ae70-3d092c392a44",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《天净沙·秋思》中“天净沙”是____名。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：“天净沙”是曲牌名，“秋思”才是题目。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "曲牌"
+      ],
+      "id": "q_103e1866-1ae1-4681-9b82-1d7db63b83bd",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《天净沙·秋思》的作者是元代戏曲作家____，该曲被誉为“秋思之祖”。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：马致远，号东篱，元代著名散曲家。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "马致远"
+      ],
+      "id": "q_f94e8ec5-3c1e-4604-8a6e-24e37c43b35e",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《天净沙·秋思》中“小桥流水人家”以乐景衬哀情，反衬出游子的孤寂愁苦。（ ）",
       "type": "boolean",
       "difficulty": 3,
-      "tip": "解析：点击左侧字母标记正确答案。",
-      "subject": "科目",
-      "level": "年级",
-      "bank": "题库名称",
+      "tip": "解析：正确。温馨景象反而更衬“断肠人在天涯”的悲凉。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
+      "images": [],
       "audio": "",
+      "listen": "",
       "language": "zh-CN",
       "a": [
         "正确",
         "错误"
       ],
       "k": 0,
-      "id": "q_ec267c64-6343-49e8-8431-a29208cf3e2e",
+      "id": "q_76578e24-bfdf-45e1-8404-97e394977097",
       "enabled": true,
       "stats": {
         "presented": 0,
         "answered": 0,
-        "correct": 0
+        "correct": 0,
+        "lastCorrect": null
       }
     },
     {
-      "q": "填空题",
+      "q": "《天净沙·秋思》中直抒游子悲苦的句子是“夕阳西下，____”。",
       "type": "text",
-      "difficulty": 4,
-      "tip": "解析：可接受答案，每行一个。",
-      "subject": "科目",
-      "level": "年级",
-      "bank": "题库名称",
+      "difficulty": 3,
+      "tip": "解析：全曲以这句点明主旨，抒发天涯游子的孤寂愁苦。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
+      "images": [],
       "audio": "",
+      "listen": "",
       "language": "zh-CN",
       "answers": [
-        "答案1",
-        "答案2",
-        "答案3",
-        "答案4"
+        "断肠人在天涯"
       ],
-      "id": "q_710296c5-3262-4446-afdb-e8f02aac16af",
+      "id": "q_b4c82120-9d29-40ca-b086-c3f253c75254",
       "a": [],
       "k": 0,
       "enabled": true,
       "stats": {
         "presented": 0,
         "answered": 0,
-        "correct": 0
+        "correct": 0,
+        "lastCorrect": null
       }
     },
     {
-      "q": "主观题",
-      "type": "subjective",
-      "difficulty": 5,
-      "tip": "解析：参考答案与评分标准",
-      "subject": "科目",
-      "level": "年级",
-      "bank": "题库名称",
+      "q": "下列词语书写有误的一项是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：应为“翻来覆去”，“复”为错别字。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
+      "images": [],
       "audio": "",
+      "listen": "",
       "language": "zh-CN",
-      "modelAnswer": "参考答案",
-      "rubric": "评分标准",
-      "id": "q_66438831-2437-4663-b6ff-f0d9ba6eb474",
+      "a": [
+        "喜出望外",
+        "暴怒",
+        "翻来复去",
+        "絮叨"
+      ],
+      "k": 2,
+      "id": "q_ec9eaf0d-6692-483e-a2e5-b94156e0d516",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《秋天的怀念》的作者是史铁生。（ ）",
+      "type": "boolean",
+      "difficulty": 1,
+      "tip": "解析：正确。史铁生，代表作《我与地坛》《务虚笔记》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 0,
+      "id": "q_84ccb867-9e79-4e9f-8bd2-0ee4ab493351",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《散步》的作者是当代作家____。",
+      "type": "text",
+      "difficulty": 1,
+      "tip": "解析：莫怀戚，《散步》是其散文代表作。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "莫怀戚"
+      ],
+      "id": "q_68088699-2067-40ac-8191-88597899e04d",
       "a": [],
       "k": 0,
       "enabled": true,
       "stats": {
         "presented": 0,
         "answered": 0,
-        "correct": 0
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列句子中加点成语使用不恰当的一项是（ ）",
+      "type": "single",
+      "difficulty": 3,
+      "tip": "解析：“各得其所”指每个人或事物都得到合适安排，不能修饰“解决问题”，C项使用不当。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "全家人各得其所，都很满意。",
+        "广场上人们花枝招展地聚集。",
+        "他对问题各得其所地逐一解决。",
+        "收到礼物他喜出望外。"
+      ],
+      "k": 2,
+      "id": "q_9537d1d5-9a8c-4035-a9c8-bdac2741412c",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《世说新语》是南朝宋____（人名）组织编写的志人小说集。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：刘义庆，南朝宋宗室、文学家，编有《世说新语》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "刘义庆"
+      ],
+      "id": "q_3a7f5168-d831-4033-845e-c7ce98fa8e87",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《咏雪》中“俄而雪骤”的“骤”意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：骤，急。雪骤即雪下得又急又大。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "突然",
+        "急速、大",
+        "停止",
+        "聚集"
+      ],
+      "k": 1,
+      "id": "q_30006969-a44d-408f-9ea4-74841541a707",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“撒盐空中差可拟”中“差”的意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：差，大致、差不多；拟，相比。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "差错",
+        "大致、差不多",
+        "相差",
+        "参差"
+      ],
+      "k": 1,
+      "id": "q_2e14bdc3-3f79-43af-9380-f278268dea92",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“尊君在不”中“不”通（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：不，同“否”，表疑问语气。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "否",
+        "布",
+        "呒",
+        "无"
+      ],
+      "k": 0,
+      "id": "q_cd24dfd7-dd15-4f97-aae9-380a99d84c34",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“元方入门不顾”中“顾”的意思是____。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：顾，回头看。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "回头看"
+      ],
+      "id": "q_f00bbe59-5d54-470e-8eae-384e24fa5729",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“陈太丘与友期行”中“期”的意思是“日期”。（ ）",
+      "type": "boolean",
+      "difficulty": 2,
+      "tip": "解析：错误。“期”意为约定，不是日期。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 1,
+      "id": "q_cd97d9f0-e906-4514-a8cb-3ff0b08dad41",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《从百草园到三味书屋》的作者是（ ）",
+      "type": "single",
+      "difficulty": 1,
+      "tip": "解析：鲁迅，原名周树人，此文选自散文集《朝花夕拾》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "郭沫若",
+        "鲁迅",
+        "老舍",
+        "朱自清"
+      ],
+      "k": 1,
+      "id": "q_3233a0a0-49c6-4eb0-9bf1-b643296035ef",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《从百草园到三味书屋》选自鲁迅的小说集《呐喊》。（ ）",
+      "type": "boolean",
+      "difficulty": 2,
+      "tip": "解析：错误。本文选自回忆性散文集《朝花夕拾》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 1,
+      "id": "q_4b040f5d-3f9d-4bc9-8f7b-01f682bb9b57",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《再塑生命的人》的作者海伦·凯勒是____（填国别）女作家、教育家。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：海伦·凯勒，美国作家，代表作《假如给我三天光明》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "美国"
+      ],
+      "id": "q_d0b29f6e-5191-4e45-a5fc-0d3598f0c51e",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“不求甚解”在《再塑生命的人》中指读书只求领会要旨，不在字句上花工夫。（ ）",
+      "type": "boolean",
+      "difficulty": 3,
+      "tip": "解析：正确。文中用其本义，指只求了解大意，不作深入探究。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 0,
+      "id": "q_d7178cad-6d82-4f39-b0ac-46958b82ea5e",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《〈论语〉十二章》中阐述学思关系的句子是“学而不思则罔，____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：罔，迷惑；殆，疑惑。强调学习与思考必须结合。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "思而不学则殆"
+      ],
+      "id": "q_2445033b-82c5-46e5-ac7a-2cc88b412277",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《〈论语〉十二章》中表明要虚心向他人学习的句子是“三人行，____”。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：焉，于此，在其中。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "必有我师焉"
+      ],
+      "id": "q_1f4918a5-ba5c-4993-8605-1764b3724407",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《论语》是记录孔子及其弟子言行的一部书，属于家经典，与《大学》《中庸》《孟子》合称（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：《论语》属儒家经典，与《大学》《中庸》《孟子》合称“四书”。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "四书",
+        "五经",
+        "六艺",
+        "十三经"
+      ],
+      "k": 0,
+      "id": "q_9b678a50-57ff-4e33-9b7c-095d9c97c596",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“人不知而不愠”中“愠”的意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：愠，生气、恼怒。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "生气、恼怒",
+        "温暖",
+        "蕴含",
+        "晕倒"
+      ],
+      "k": 0,
+      "id": "q_db7f2cf4-7dc5-41b4-96a6-57eca8399455",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《〈论语〉十二章》中感叹时光流逝的句子是“逝者如斯夫，____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：斯，这，指河水；孔子借流水感叹时光不停流逝。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "不舍昼夜"
+      ],
+      "id": "q_cdca2af7-78a5-4c61-93be-79ff4e74fe94",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《纪念白求恩》的作者是（ ）",
+      "type": "single",
+      "difficulty": 1,
+      "tip": "解析：毛泽东于1939年写下此文，悼念国际主义战士白求恩。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "毛泽东",
+        "周恩来",
+        "朱德",
+        "邓小平"
+      ],
+      "k": 0,
+      "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“麻木不仁”在文中是褒义词，赞美白求恩对工作极端负责。（ ）",
+      "type": "boolean",
+      "difficulty": 2,
+      "tip": "解析：错误。“麻木不仁”是批评一些人对外界事物漠不关心，含贬义。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 1,
+      "id": "q_427a931e-edbb-4365-9133-302c023543dd",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《植树的牧羊人》作者是法国作家____。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：让·乔诺，法国作家，本文又名《种树的男人》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "让·乔诺"
+      ],
+      "id": "q_4b676101-47d0-491b-9a8f-f1cb79aa88c7",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《诫子书》是诸葛亮写给儿子的一封家书。（ ）",
+      "type": "boolean",
+      "difficulty": 1,
+      "tip": "解析：正确。《诫子书》是诸葛亮劝勉儿子诸葛瞻修身立志的家书。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 0,
+      "id": "q_451259d0-1673-4a9c-8b2e-c8dfcc5fa0ad",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“非淡泊无以明志”中“明志”的意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：明志，使志向明确、坚定。不追求名利才能坚定志向。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "明确、坚定志向",
+        "名字响亮",
+        "明亮的志向",
+        "表明身份"
+      ],
+      "k": 0,
+      "id": "q_2a7115b4-1c1e-4137-954e-246f416e1c28",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《诫子书》中的修身名句是“静以修身，____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：依靠内心安静来修养身心，依靠俭朴节约来培养品德。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "俭以养德"
+      ],
+      "id": "q_53e70f3c-568f-4eb9-bf22-9bc854cc7a92",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《诫子书》中劝勉珍惜光阴的名句是“年与时驰，____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：年华随时光飞驰，意志随岁月消磨，劝人珍惜光阴、及早努力。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "意与日去"
+      ],
+      "id": "q_0223ea94-338f-4f80-8e65-001021dac4e4",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《猫》的作者及其主要表达的情感是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：郑振铎《猫》，因误判第三只猫而棒打它，真相大白后深感自责愧疚。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "郑振铎，对第三只猫冤死的自责",
+        "鲁迅，对猫的厌恶",
+        "老舍，对猫的喜爱",
+        "郭沫若，对自然的赞美"
+      ],
+      "k": 0,
+      "id": "q_43ec6298-455d-42e4-88d4-716ca31188b5",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《动物笑谈》的作者是奥地利动物行为学家（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：康拉德·劳伦兹，《动物笑谈》选自科普作品《所罗门王的指环》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "康拉德·劳伦兹",
+        "让·乔诺",
+        "法布尔",
+        "布封"
+      ],
+      "k": 0,
+      "id": "q_da3183aa-71a3-401d-a61e-a9e3e8b7dee8",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《狼》的作者是清代文学家（ ）",
+      "type": "single",
+      "difficulty": 1,
+      "tip": "解析：蒲松龄，世称聊斋先生，著有文言小说集《聊斋志异》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "蒲松龄",
+        "纪昀",
+        "吴敬梓",
+        "曹雪芹"
+      ],
+      "k": 0,
+      "id": "q_a5a5e760-ab4c-449b-9dee-6bc33f5f5e08",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“苫蔽成丘”中“苫蔽”的意思是（ ）",
+      "type": "single",
+      "difficulty": 3,
+      "tip": "解析：苫蔽，覆盖、遮蔽。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "覆盖、遮蔽",
+        "铲除",
+        "闪避",
+        "闪烁"
+      ],
+      "k": 0,
+      "id": "q_79b296a2-cf3d-475b-bd86-a96595696105",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“其一犬坐于前”中“犬”的用法是（ ）",
+      "type": "single",
+      "difficulty": 3,
+      "tip": "解析：犬，名词作状语，像狗一样（坐着）。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "名词作状语，像狗一样",
+        "名词作动词",
+        "形容词",
+        "使动用法"
+      ],
+      "k": 0,
+      "id": "q_cf6668d2-d6dd-428c-afcd-cf388e4ed17d",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《狼》中讽刺狡诈者终无好下场的句子是“禽兽之变诈几何哉？____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：止，同“只”。禽兽的欺骗手段有多少呢？只给人增加笑料罢了。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "止增笑耳"
+      ],
+      "id": "q_9f2d5ac4-bad5-4b91-8062-fda7ac6d7956",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“乃悟前狼假寐”中“寐”的意思是“醒来”。（ ）",
+      "type": "boolean",
+      "difficulty": 2,
+      "tip": "解析：错误。寐，睡觉。假寐即假装睡觉。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 1,
+      "id": "q_e4457690-33a2-4714-a0b2-0c643a4d21a1",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《皇帝的新装》作者是____（国别）童话作家安徒生。",
+      "type": "text",
+      "difficulty": 1,
+      "tip": "解析：安徒生，丹麦作家，代表作《卖火柴的小女孩》《丑小鸭》等。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "丹麦"
+      ],
+      "id": "q_46b2bd6d-ca3d-43f4-a78e-35b5466c3c2f",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《皇帝的新装》最后是一个小孩说出了皇帝什么也没穿的真相。（ ）",
+      "type": "boolean",
+      "difficulty": 1,
+      "tip": "解析：正确。小孩天真的话揭穿了骗子设下的骗局。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 0,
+      "id": "q_19cd254c-c5f7-43ce-b8a0-92d78ab0a466",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《天上的街市》中作者由地上的街灯联想到天上的明星，运用的手法是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：由街灯想到明星属于联想；诗中“天上的街市”则是想象。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "比喻",
+        "联想",
+        "夸张",
+        "排比"
+      ],
+      "k": 1,
+      "id": "q_b5647291-46ab-4cbc-a405-1ec0fa5b692c",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《天上的街市》的作者是现代诗人____，代表作有诗集《女神》。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：郭沫若，诗人、学者，诗集《女神》《星空》等。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "郭沫若"
+      ],
+      "id": "q_9acc1ffe-bc09-490d-85c5-620c270792c3",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《穿井得一人》中“得一人之使”的“使”意思是（ ）",
+      "type": "single",
+      "difficulty": 3,
+      "tip": "解析：使，使唤、劳力。打井后节省一个人的劳力，并非从井里挖出一个人。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "使用",
+        "使唤、劳力",
+        "派遣",
+        "即使"
+      ],
+      "k": 1,
+      "id": "q_612d50a3-35ee-469a-9c8a-143441ff37c1",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“杞人忧天”比喻不必要的或缺乏根据的忧虑和担心。（ ）",
+      "type": "boolean",
+      "difficulty": 2,
+      "tip": "解析：正确。该成语出自《列子·天瑞》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 0,
+      "id": "q_a942d728-48b6-4ee5-877d-f28ebff3e3de",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列作品与作者对应正确的有（ ）",
+      "type": "multiple",
+      "difficulty": 2,
+      "tip": "解析：《春》——朱自清、《济南的冬天》——老舍、《狼》——蒲松龄对应正确；《秋天的怀念》作者是史铁生，非鲁迅。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "《春》——朱自清",
+        "《济南的冬天》——老舍",
+        "《秋天的怀念》——鲁迅",
+        "《狼》——蒲松龄"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "k": 0,
+      "id": "q_0c7e7927-1a3c-43f6-b5d0-d570dcfd58eb",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《论语》《孟子》《大学》《中庸》合称“四书”。（ ）",
+      "type": "boolean",
+      "difficulty": 2,
+      "tip": "解析：正确。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "正确",
+        "错误"
+      ],
+      "k": 0,
+      "id": "q_bee18342-c6c1-4fa8-8869-c39a522d9da6",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“老舍”原名____，被授予“人民艺术家”称号。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：老舍原名舒庆春，字舍予，代表作《骆驼祥子》《四世同堂》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "舒庆春"
+      ],
+      "id": "q_c39e6863-7d5f-475a-8a8c-cd1d3b213bcf",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列句子朗读停顿划分正确的一项是（ ）",
+      "type": "single",
+      "difficulty": 3,
+      "tip": "解析：“学而不思”是条件，“则罔”是结果，其间应停顿，A正确。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "学而不思／则罔",
+        "学／而不思则／罔",
+        "学而不／思则罔",
+        "学而／不思则／罔"
+      ],
+      "k": 0,
+      "id": "q_8342e117-8d90-41ca-ad4d-27428cbb528b",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《次北固山下》中表达思乡之情的句子是“乡书何处达？____”。",
+      "type": "text",
+      "difficulty": 3,
+      "tip": "解析：归雁指北归的大雁，借此寄托将家书传到洛阳的愿望。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "归雁洛阳边"
+      ],
+      "id": "q_b9bf10b4-19e9-44d7-89ce-1df529963bbc",
+      "a": [],
+      "k": 0,
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列加点字注音有误的一项是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：“应和”的“和”应读 hè，表示声音相应，此处标 hé 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "酝酿（niàng）",
+        "黄晕（yùn）",
+        "应和（hé）",
+        "抖擞（sǒu）"
+      ],
+      "k": 3,
+      "id": "q_526810b5-521c-498b-933b-ea6d7509986c",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列加点字注音正确的有（ ）",
+      "type": "multiple",
+      "difficulty": 2,
+      "tip": "解析：着zhuó、贮zhù、澄chéng三项注音正确；“吝啬”应读 lìn，标 lìng 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "着落（zhuó）",
+        "贮蓄（zhù）",
+        "澄清（chéng）",
+        "吝啬（lìng）"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "k": 0,
+      "id": "q_dc69ddd5-8dcf-4e17-a8c1-8f723ba94da2",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“粗犷”的“犷”正确读音是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：“犷”读 guǎng，意为粗野、豪放，常被误读为 kuàng。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "kuàng",
+        "guǎng",
+        "guāng",
+        "kàng"
+      ],
+      "k": 1,
+      "id": "q_cc9d076d-3b38-4e97-a9e1-b865b5e62fa1",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列各组词语中，加点字注音有误的一项是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：“静谧”的“谧”读 mì，B项标 bì 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "莅临（lì）",
+        "静谧（bì）",
+        "屋檐（yán）",
+        "娇媚（mèi）"
+      ],
+      "k": 1,
+      "id": "q_9ba3ab47-de08-43fc-936c-0166f0791f06",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "根据拼音写词语：dǒu sǒu（ ）",
+      "type": "text",
+      "difficulty": 1,
+      "tip": "解析：抖擞，振作、奋发。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "抖擞"
+      ],
+      "a": [],
+      "k": 0,
+      "id": "q_d240a18d-5d23-4a75-92a0-6d94e82605fb",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列各组词语中，加点字注音正确的有（ ）",
+      "type": "multiple",
+      "difficulty": 2,
+      "tip": "解析：悴cuì、诀jué、侍shì三项注音正确；“瘫痪”应读 tān，标 tàn 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "瘫痪（tàn）",
+        "憔悴（cuì）",
+        "诀别（jué）",
+        "侍弄（shì）"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
+      "k": 1,
+      "id": "q_7cdac8ac-2ef3-4a75-bc08-028dbe8484ff",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列加点字的注音，正确的有（ ）",
+      "type": "multiple",
+      "difficulty": 2,
+      "tip": "解析：霎shà、歧qí、决jué三项注音正确；“粼粼”应读 lín，标 lǐn 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "一霎（shà）",
+        "分歧（qí）",
+        "粼粼（lǐn）",
+        "取决（jué）"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "k": 0,
+      "id": "q_4966482e-11b4-4e22-9b63-e2ae8c74b1b3",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下面词语中，加点字注音正确的有（ ）",
+      "type": "multiple",
+      "difficulty": 2,
+      "tip": "解析：凿záo、攒cuán、秕bǐ三项注音正确；“菜畦”应读 qí，标 wǎ 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "确凿（záo）",
+        "菜畦（wǎ）",
+        "攒成（cuán）",
+        "秕谷（bǐ）"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "k": 0,
+      "id": "q_47b788f6-a0b1-45c9-9efe-76c32fd7f5ad",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列加点字的注音，有误的一项是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：“奥秘”的“奥”读 ào，D项标 òu 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "搓捻（niǎn）",
+        "绽开（zhàn）",
+        "惭愧（cán）",
+        "奥秘（òu）"
+      ],
+      "k": 3,
+      "id": "q_fcbfbc88-1d93-4a59-a42a-ce64237947f3",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“好之者不如乐之者”中“好”的读音和意思分别是（ ）",
+      "type": "single",
+      "difficulty": 3,
+      "tip": "解析：好，读 hào，动词，喜爱。爱好它的人不如以它为乐的人。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "hǎo，好坏",
+        "hào，喜爱",
+        "hào，好的",
+        "hǎo，爱好"
+      ],
+      "k": 1,
+      "id": "q_e45bd11a-b34a-4112-b1c2-274e715e68ba",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下面词语中，加点字注音有误的一项是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：“狭隘”的“隘”读 ài，B项标 yì 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "殉职（xùn）",
+        "狭隘（yì）",
+        "热忱（chén）",
+        "拈轻怕重（niān）"
+      ],
+      "k": 1,
+      "id": "q_8bb19c46-e421-45d7-8c3a-084e0589fb58",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列各项中，加点字注音正确的有（ ）",
+      "type": "multiple",
+      "difficulty": 2,
+      "tip": "解析：慨kǎi、篷péng、寡guǎ三项注音正确；“废墟”应读 xū，标 xù 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "慷慨（kǎi）",
+        "废墟（xù）",
+        "帐篷（péng）",
+        "沉默寡言（guǎ）"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "k": 0,
+      "id": "q_53e8a45c-7058-441d-9ed1-5c689f569107",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“刨根问底”中“刨”的正确读音是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：刨，读 páo，意为追究底细。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "bào",
+        "páo",
+        "pāo",
+        "bāo"
+      ],
+      "k": 1,
+      "id": "q_f78e42de-5116-4bef-9408-0296f29090a5",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《走一步，再走一步》中“参差不齐”的“参差”读音为____。",
+      "type": "text",
+      "difficulty": 2,
+      "tip": "解析：参差，形容长短、高低不齐，读 cēn cī。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "answers": [
+        "cēn cī"
+      ],
+      "a": [],
+      "k": 0,
+      "id": "q_22e5f915-2d0d-4e2d-9b6b-07846d9325e2",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列各项中，加点字注音有错误的一项是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：“蜷伏”的“蜷”应读 quán，B项标 juǎn 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "怂恿（yǒng）",
+        "蜷伏（juǎn）",
+        "惩戒（chéng）",
+        "叮嘱（dīng）"
+      ],
+      "k": 1,
+      "id": "q_22469fbf-9999-4097-bf99-9f866b5ba6c8",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列加点字注音完全正确的有（ ）",
+      "type": "multiple",
+      "difficulty": 2,
+      "tip": "解析：蹒pán、俯fǔ、奕yì三项注音正确；“余晖”应读 huī，标 huì 有误。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "蹒跚（pán）",
+        "余晖（huì）",
+        "俯冲（fǔ）",
+        "神采奕奕（yì）"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "k": 0,
+      "id": "q_2765ac90-837d-4270-99da-77310249e39c",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“随声附和”中“和”的读音是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：和，读 hè，声音相应。随声附和指别人说什么就跟着说什么。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "hé",
+        "hè",
+        "huó",
+        "huò"
+      ],
+      "k": 1,
+      "id": "q_a23d66ef-28c8-4b23-8a49-1124d57c48ba",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“莽莽榛榛”中“榛”的读音是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：榛，读 zhēn，形容草木丛生的样子。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "qín",
+        "zhēn",
+        "jīn",
+        "zēn"
+      ],
+      "k": 1,
+      "id": "q_455197d0-33aa-4246-91de-96299b040814",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
       }
     }
   ]
