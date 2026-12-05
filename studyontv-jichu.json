@@ -611,40 +611,6 @@
       }
     },
     {
-      "q": "下列作品与作者对应正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：《春》——朱自清、《济南的冬天》——老舍、《狼》——蒲松龄对应正确；《秋天的怀念》作者是史铁生，非鲁迅。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "《春》——朱自清",
-        "《济南的冬天》——老舍",
-        "《秋天的怀念》——鲁迅",
-        "《狼》——蒲松龄"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
-      "k": 0,
-      "id": "q_0c7e7927-1a3c-43f6-b5d0-d570dcfd58eb",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
       "q": "下列句子朗读停顿划分正确的一项是（ ）",
       "type": "single",
       "difficulty": 3,
@@ -703,40 +669,6 @@
       }
     },
     {
-      "q": "下列加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：着zhuó、贮zhù、澄chéng三项注音正确；“吝啬”应读 lìn，标 lìng 有误。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "着落（zhuó）",
-        "贮蓄（zhù）",
-        "澄清（chéng）",
-        "吝啬（lìng）"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        2
-      ],
-      "k": 0,
-      "id": "q_dc69ddd5-8dcf-4e17-a8c1-8f723ba94da2",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
       "q": "“粗犷”的“犷”正确读音是（ ）",
       "type": "single",
       "difficulty": 2,
@@ -786,108 +718,6 @@
       ],
       "k": 1,
       "id": "q_9ba3ab47-de08-43fc-936c-0166f0791f06",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "下列各组词语中，加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：悴cuì、诀jué、侍shì三项注音正确；“瘫痪”应读 tān，标 tàn 有误。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "瘫痪（tàn）",
-        "憔悴（cuì）",
-        "诀别（jué）",
-        "侍弄（shì）"
-      ],
-      "correctIndices": [
-        1,
-        2,
-        3
-      ],
-      "k": 1,
-      "id": "q_7cdac8ac-2ef3-4a75-bc08-028dbe8484ff",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "下列加点字的注音，正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：霎shà、歧qí、决jué三项注音正确；“粼粼”应读 lín，标 lǐn 有误。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "一霎（shà）",
-        "分歧（qí）",
-        "粼粼（lǐn）",
-        "取决（jué）"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
-      "k": 0,
-      "id": "q_4966482e-11b4-4e22-9b63-e2ae8c74b1b3",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "下面词语中，加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：凿záo、攒cuán、秕bǐ三项注音正确；“菜畦”应读 qí，标 wǎ 有误。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "确凿（záo）",
-        "菜畦（wǎ）",
-        "攒成（cuán）",
-        "秕谷（bǐ）"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
-      ],
-      "k": 0,
-      "id": "q_47b788f6-a0b1-45c9-9efe-76c32fd7f5ad",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -984,40 +814,6 @@
       }
     },
     {
-      "q": "下列各项中，加点字注音正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：慨kǎi、篷péng、寡guǎ三项注音正确；“废墟”应读 xū，标 xù 有误。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "慷慨（kǎi）",
-        "废墟（xù）",
-        "帐篷（péng）",
-        "沉默寡言（guǎ）"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
-      ],
-      "k": 0,
-      "id": "q_53e8a45c-7058-441d-9ed1-5c689f569107",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
       "q": "“刨根问底”中“刨”的正确读音是（ ）",
       "type": "single",
       "difficulty": 2,
@@ -1067,40 +863,6 @@
       ],
       "k": 1,
       "id": "q_22469fbf-9999-4097-bf99-9f866b5ba6c8",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "下列加点字注音完全正确的有（ ）",
-      "type": "multiple",
-      "difficulty": 2,
-      "tip": "解析：蹒pán、俯fǔ、奕yì三项注音正确；“余晖”应读 huī，标 huì 有误。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "蹒跚（pán）",
-        "余晖（huì）",
-        "俯冲（fǔ）",
-        "神采奕奕（yì）"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
-      ],
-      "k": 0,
-      "id": "q_2765ac90-837d-4270-99da-77310249e39c",
       "enabled": true,
       "stats": {
         "presented": 0,
