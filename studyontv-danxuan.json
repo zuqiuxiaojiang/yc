@@ -118,6 +118,180 @@
       }
     },
     {
+      "q": "下列词语书写有误的一项是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：应为“翻来覆去”，“复”为错别字。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "喜出望外",
+        "暴怒",
+        "翻来复去",
+        "絮叨"
+      ],
+      "k": 2,
+      "id": "q_ec9eaf0d-6692-483e-a2e5-b94156e0d516",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "下列句子中加点成语使用不恰当的一项是（ ）",
+      "type": "single",
+      "difficulty": 3,
+      "tip": "解析：“各得其所”指每个人或事物都得到合适安排，不能修饰“解决问题”，C项使用不当。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "全家人各得其所，都很满意。",
+        "广场上人们花枝招展地聚集。",
+        "他对问题各得其所地逐一解决。",
+        "收到礼物他喜出望外。"
+      ],
+      "k": 2,
+      "id": "q_9537d1d5-9a8c-4035-a9c8-bdac2741412c",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《咏雪》中“俄而雪骤”的“骤”意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：骤，急。雪骤即雪下得又急又大。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "突然",
+        "急速、大",
+        "停止",
+        "聚集"
+      ],
+      "k": 1,
+      "id": "q_30006969-a44d-408f-9ea4-74841541a707",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“撒盐空中差可拟”中“差”的意思是（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：差，大致、差不多；拟，相比。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "差错",
+        "大致、差不多",
+        "相差",
+        "参差"
+      ],
+      "k": 1,
+      "id": "q_2e14bdc3-3f79-43af-9380-f278268dea92",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "“尊君在不”中“不”通（ ）",
+      "type": "single",
+      "difficulty": 2,
+      "tip": "解析：不，同“否”，表疑问语气。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "否",
+        "布",
+        "呒",
+        "无"
+      ],
+      "k": 0,
+      "id": "q_cd24dfd7-dd15-4f97-aae9-380a99d84c34",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
+      "q": "《从百草园到三味书屋》的作者是（ ）",
+      "type": "single",
+      "difficulty": 1,
+      "tip": "解析：鲁迅，原名周树人，此文选自散文集《朝花夕拾》。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
+      "a": [
+        "郭沫若",
+        "鲁迅",
+        "老舍",
+        "朱自清"
+      ],
+      "k": 1,
+      "id": "q_3233a0a0-49c6-4eb0-9bf1-b643296035ef",
+      "enabled": true,
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
+    {
       "q": "下列句子朗读停顿划分正确的一项是（ ）",
       "type": "single",
       "difficulty": 3,
