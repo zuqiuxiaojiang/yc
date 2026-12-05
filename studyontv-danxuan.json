@@ -2,10 +2,10 @@
   "version": 2,
   "items": [
     {
-      "q": "“人不知而不愠”中“愠”的意思是（ ）",
+      "q": "《纪念白求恩》的作者是（ ）",
       "type": "single",
-      "difficulty": 2,
-      "tip": "解析：愠，生气、恼怒。",
+      "difficulty": 1,
+      "tip": "解析：毛泽东于1939年写下此文，悼念国际主义战士白求恩。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -15,42 +15,13 @@
       "listen": "",
       "language": "zh-CN",
       "a": [
-        "生气、恼怒",
-        "温暖",
-        "蕴含",
-        "晕倒"
+        "毛泽东",
+        "周恩来",
+        "朱德",
+        "邓小平"
       ],
       "k": 0,
-      "id": "q_db7f2cf4-7dc5-41b4-96a6-57eca8399455",
-      "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
-    },
-    {
-      "q": "“非淡泊无以明志”中“明志”的意思是（ ）",
-      "type": "single",
-      "difficulty": 2,
-      "tip": "解析：明志，使志向明确、坚定。不追求名利才能坚定志向。",
-      "subject": "语文",
-      "level": "七年级上册",
-      "bank": "七年级上册统编人教版语文基础题库",
-      "image": "",
-      "images": [],
-      "audio": "",
-      "listen": "",
-      "language": "zh-CN",
-      "a": [
-        "明确、坚定志向",
-        "名字响亮",
-        "明亮的志向",
-        "表明身份"
-      ],
-      "k": 0,
-      "id": "q_2a7115b4-1c1e-4137-954e-246f416e1c28",
+      "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
       "enabled": true,
       "stats": {
         "presented": 0,
