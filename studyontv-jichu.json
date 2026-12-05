@@ -21,7 +21,6 @@
         "静墨"
       ],
       "k": 0,
-      "id": "q_0d31fafa-caa9-4037-b1c1-2815575e4178",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -46,7 +45,6 @@
       "answers": [
         "朱自清"
       ],
-      "id": "q_fedfc461-c9db-4312-9ad9-549e0e85a5bd",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -73,7 +71,6 @@
       "answers": [
         "山岛竦峙"
       ],
-      "id": "q_874baae5-8875-40ef-b6d4-23129140c5f9",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -100,7 +97,6 @@
       "answers": [
         "曹操"
       ],
-      "id": "q_bc13486c-17b6-47a4-90d6-258ad9c8190c",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -131,7 +127,6 @@
         "词"
       ],
       "k": 1,
-      "id": "q_113011ad-aab1-4ade-989e-74390fdefca9",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -156,7 +151,6 @@
       "answers": [
         "随君直到夜郎西"
       ],
-      "id": "q_520b4d08-28fb-4d14-adec-6cb221fbce20",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -187,7 +181,6 @@
         "离职"
       ],
       "k": 1,
-      "id": "q_86bd1d74-0a53-4337-8ebc-24a54e158e3a",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -212,7 +205,6 @@
       "answers": [
         "海日生残夜"
       ],
-      "id": "q_fc16c40b-c2c8-4776-81c4-b6a2639d387e",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -243,7 +235,6 @@
         "王之涣"
       ],
       "k": 0,
-      "id": "q_bc4c9112-ad3c-48b7-ae70-3d092c392a44",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -268,7 +259,6 @@
       "answers": [
         "曲牌"
       ],
-      "id": "q_103e1866-1ae1-4681-9b82-1d7db63b83bd",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -295,7 +285,6 @@
       "answers": [
         "马致远"
       ],
-      "id": "q_f94e8ec5-3c1e-4604-8a6e-24e37c43b35e",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -324,7 +313,6 @@
         "错误"
       ],
       "k": 0,
-      "id": "q_76578e24-bfdf-45e1-8404-97e394977097",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -349,7 +337,6 @@
       "answers": [
         "断肠人在天涯"
       ],
-      "id": "q_b4c82120-9d29-40ca-b086-c3f253c75254",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -380,7 +367,6 @@
         "絮叨"
       ],
       "k": 2,
-      "id": "q_ec9eaf0d-6692-483e-a2e5-b94156e0d516",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -407,7 +393,6 @@
         "错误"
       ],
       "k": 0,
-      "id": "q_84ccb867-9e79-4e9f-8bd2-0ee4ab493351",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -432,7 +417,6 @@
       "answers": [
         "莫怀戚"
       ],
-      "id": "q_68088699-2067-40ac-8191-88597899e04d",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -463,7 +447,6 @@
         "收到礼物他喜出望外。"
       ],
       "k": 2,
-      "id": "q_9537d1d5-9a8c-4035-a9c8-bdac2741412c",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -488,7 +471,6 @@
       "answers": [
         "刘义庆"
       ],
-      "id": "q_3a7f5168-d831-4033-845e-c7ce98fa8e87",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -519,7 +501,6 @@
         "聚集"
       ],
       "k": 1,
-      "id": "q_30006969-a44d-408f-9ea4-74841541a707",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -548,7 +529,6 @@
         "参差"
       ],
       "k": 1,
-      "id": "q_2e14bdc3-3f79-43af-9380-f278268dea92",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -577,7 +557,6 @@
         "无"
       ],
       "k": 0,
-      "id": "q_cd24dfd7-dd15-4f97-aae9-380a99d84c34",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -602,7 +581,6 @@
       "answers": [
         "回头看"
       ],
-      "id": "q_f00bbe59-5d54-470e-8eae-384e24fa5729",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -631,7 +609,6 @@
         "错误"
       ],
       "k": 1,
-      "id": "q_cd97d9f0-e906-4514-a8cb-3ff0b08dad41",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -660,7 +637,6 @@
         "朱自清"
       ],
       "k": 1,
-      "id": "q_3233a0a0-49c6-4eb0-9bf1-b643296035ef",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -687,7 +663,6 @@
         "错误"
       ],
       "k": 1,
-      "id": "q_4b040f5d-3f9d-4bc9-8f7b-01f682bb9b57",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -712,7 +687,6 @@
       "answers": [
         "美国"
       ],
-      "id": "q_d0b29f6e-5191-4e45-a5fc-0d3598f0c51e",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -741,7 +715,6 @@
         "错误"
       ],
       "k": 0,
-      "id": "q_d7178cad-6d82-4f39-b0ac-46958b82ea5e",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -766,7 +739,6 @@
       "answers": [
         "思而不学则殆"
       ],
-      "id": "q_2445033b-82c5-46e5-ac7a-2cc88b412277",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -793,7 +765,6 @@
       "answers": [
         "必有我师焉"
       ],
-      "id": "q_1f4918a5-ba5c-4993-8605-1764b3724407",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -824,7 +795,6 @@
         "十三经"
       ],
       "k": 0,
-      "id": "q_9b678a50-57ff-4e33-9b7c-095d9c97c596",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -853,7 +823,6 @@
         "晕倒"
       ],
       "k": 0,
-      "id": "q_db7f2cf4-7dc5-41b4-96a6-57eca8399455",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -878,7 +847,6 @@
       "answers": [
         "不舍昼夜"
       ],
-      "id": "q_cdca2af7-78a5-4c61-93be-79ff4e74fe94",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -909,7 +877,6 @@
         "邓小平"
       ],
       "k": 0,
-      "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -936,7 +903,6 @@
         "错误"
       ],
       "k": 1,
-      "id": "q_427a931e-edbb-4365-9133-302c023543dd",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -961,7 +927,6 @@
       "answers": [
         "让·乔诺"
       ],
-      "id": "q_4b676101-47d0-491b-9a8f-f1cb79aa88c7",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -990,7 +955,6 @@
         "错误"
       ],
       "k": 0,
-      "id": "q_451259d0-1673-4a9c-8b2e-c8dfcc5fa0ad",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1019,7 +983,6 @@
         "表明身份"
       ],
       "k": 0,
-      "id": "q_2a7115b4-1c1e-4137-954e-246f416e1c28",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1044,7 +1007,6 @@
       "answers": [
         "俭以养德"
       ],
-      "id": "q_53e70f3c-568f-4eb9-bf22-9bc854cc7a92",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -1071,7 +1033,6 @@
       "answers": [
         "意与日去"
       ],
-      "id": "q_0223ea94-338f-4f80-8e65-001021dac4e4",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -1102,7 +1063,6 @@
         "郭沫若，对自然的赞美"
       ],
       "k": 0,
-      "id": "q_43ec6298-455d-42e4-88d4-716ca31188b5",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1131,7 +1091,6 @@
         "布封"
       ],
       "k": 0,
-      "id": "q_da3183aa-71a3-401d-a61e-a9e3e8b7dee8",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1160,7 +1119,6 @@
         "曹雪芹"
       ],
       "k": 0,
-      "id": "q_a5a5e760-ab4c-449b-9dee-6bc33f5f5e08",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1189,7 +1147,6 @@
         "闪烁"
       ],
       "k": 0,
-      "id": "q_79b296a2-cf3d-475b-bd86-a96595696105",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1218,7 +1175,6 @@
         "使动用法"
       ],
       "k": 0,
-      "id": "q_cf6668d2-d6dd-428c-afcd-cf388e4ed17d",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1243,7 +1199,6 @@
       "answers": [
         "止增笑耳"
       ],
-      "id": "q_9f2d5ac4-bad5-4b91-8062-fda7ac6d7956",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -1272,7 +1227,6 @@
         "错误"
       ],
       "k": 1,
-      "id": "q_e4457690-33a2-4714-a0b2-0c643a4d21a1",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1297,7 +1251,6 @@
       "answers": [
         "丹麦"
       ],
-      "id": "q_46b2bd6d-ca3d-43f4-a78e-35b5466c3c2f",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -1326,7 +1279,6 @@
         "错误"
       ],
       "k": 0,
-      "id": "q_19cd254c-c5f7-43ce-b8a0-92d78ab0a466",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1355,7 +1307,6 @@
         "排比"
       ],
       "k": 1,
-      "id": "q_b5647291-46ab-4cbc-a405-1ec0fa5b692c",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1380,7 +1331,6 @@
       "answers": [
         "郭沫若"
       ],
-      "id": "q_9acc1ffe-bc09-490d-85c5-620c270792c3",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -1411,7 +1361,6 @@
         "即使"
       ],
       "k": 1,
-      "id": "q_612d50a3-35ee-469a-9c8a-143441ff37c1",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1438,7 +1387,6 @@
         "错误"
       ],
       "k": 0,
-      "id": "q_a942d728-48b6-4ee5-877d-f28ebff3e3de",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1472,7 +1420,6 @@
         3
       ],
       "k": 0,
-      "id": "q_0c7e7927-1a3c-43f6-b5d0-d570dcfd58eb",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1499,7 +1446,6 @@
         "错误"
       ],
       "k": 0,
-      "id": "q_bee18342-c6c1-4fa8-8869-c39a522d9da6",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1524,7 +1470,6 @@
       "answers": [
         "舒庆春"
       ],
-      "id": "q_c39e6863-7d5f-475a-8a8c-cd1d3b213bcf",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -1555,7 +1500,6 @@
         "学而／不思则／罔"
       ],
       "k": 0,
-      "id": "q_8342e117-8d90-41ca-ad4d-27428cbb528b",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1580,7 +1524,6 @@
       "answers": [
         "归雁洛阳边"
       ],
-      "id": "q_b9bf10b4-19e9-44d7-89ce-1df529963bbc",
       "a": [],
       "k": 0,
       "enabled": true,
@@ -1611,7 +1554,6 @@
         "抖擞（sǒu）"
       ],
       "k": 3,
-      "id": "q_526810b5-521c-498b-933b-ea6d7509986c",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1645,7 +1587,6 @@
         2
       ],
       "k": 0,
-      "id": "q_dc69ddd5-8dcf-4e17-a8c1-8f723ba94da2",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1674,7 +1615,6 @@
         "kàng"
       ],
       "k": 1,
-      "id": "q_cc9d076d-3b38-4e97-a9e1-b865b5e62fa1",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1703,7 +1643,6 @@
         "娇媚（mèi）"
       ],
       "k": 1,
-      "id": "q_9ba3ab47-de08-43fc-936c-0166f0791f06",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1730,7 +1669,6 @@
       ],
       "a": [],
       "k": 0,
-      "id": "q_d240a18d-5d23-4a75-92a0-6d94e82605fb",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1764,7 +1702,6 @@
         3
       ],
       "k": 1,
-      "id": "q_7cdac8ac-2ef3-4a75-bc08-028dbe8484ff",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1798,7 +1735,6 @@
         3
       ],
       "k": 0,
-      "id": "q_4966482e-11b4-4e22-9b63-e2ae8c74b1b3",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1832,7 +1768,6 @@
         3
       ],
       "k": 0,
-      "id": "q_47b788f6-a0b1-45c9-9efe-76c32fd7f5ad",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1861,7 +1796,6 @@
         "奥秘（òu）"
       ],
       "k": 3,
-      "id": "q_fcbfbc88-1d93-4a59-a42a-ce64237947f3",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1890,7 +1824,6 @@
         "hǎo，爱好"
       ],
       "k": 1,
-      "id": "q_e45bd11a-b34a-4112-b1c2-274e715e68ba",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1919,7 +1852,6 @@
         "拈轻怕重（niān）"
       ],
       "k": 1,
-      "id": "q_8bb19c46-e421-45d7-8c3a-084e0589fb58",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1953,7 +1885,6 @@
         3
       ],
       "k": 0,
-      "id": "q_53e8a45c-7058-441d-9ed1-5c689f569107",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -1982,7 +1913,6 @@
         "bāo"
       ],
       "k": 1,
-      "id": "q_f78e42de-5116-4bef-9408-0296f29090a5",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -2009,7 +1939,6 @@
       ],
       "a": [],
       "k": 0,
-      "id": "q_22e5f915-2d0d-4e2d-9b6b-07846d9325e2",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -2038,7 +1967,6 @@
         "叮嘱（dīng）"
       ],
       "k": 1,
-      "id": "q_22469fbf-9999-4097-bf99-9f866b5ba6c8",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -2072,7 +2000,6 @@
         3
       ],
       "k": 0,
-      "id": "q_2765ac90-837d-4270-99da-77310249e39c",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -2101,7 +2028,6 @@
         "huò"
       ],
       "k": 1,
-      "id": "q_a23d66ef-28c8-4b23-8a49-1124d57c48ba",
       "enabled": true,
       "stats": {
         "presented": 0,
@@ -2130,7 +2056,6 @@
         "zēn"
       ],
       "k": 1,
-      "id": "q_455197d0-33aa-4246-91de-96299b040814",
       "enabled": true,
       "stats": {
         "presented": 0,
