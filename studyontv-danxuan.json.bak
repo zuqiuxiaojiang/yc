@@ -2,10 +2,10 @@
   "version": 2,
   "items": [
     {
-      "q": "纪念白求恩的作者是朱德。",
+      "q": "皇帝的新装中，让一个孩子说出真话，其用意是以童真反衬成人虚伪。",
       "type": "boolean",
-      "difficulty": 2,
-      "tip": "错误，作者是毛泽东。",
+      "difficulty": 3,
+      "tip": "正确。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "测试库",
@@ -13,8 +13,8 @@
       "audio": "",
       "language": "zh-CN",
       "a": ["正确", "错误"],
-      "k": 1,
-      "id": "q_test_28_a",
+      "k": 0,
+      "id": "q_test_26_a",
       "enabled": true,
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     }
