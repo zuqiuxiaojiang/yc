@@ -12,20 +12,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "朱自清",
-        "老舍",
-        "鲁迅",
-        "冰心"
-      ],
+      "a": ["朱自清", "老舍", "鲁迅", "冰心"],
       "k": 0,
       "id": "q_yw_s_01",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "下列词语中，没有错别字的一项是？",
@@ -38,20 +29,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "花支招展",
-        "呼朋引拌",
-        "混为一谈",
-        "各得其锁"
-      ],
+      "a": ["花支招展", "呼朋引拌", "混为一谈", "各得其锁"],
       "k": 2,
       "id": "q_yw_s_02",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "济南的冬天的作者是谁？",
@@ -64,20 +46,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "朱自清",
-        "老舍",
-        "刘湛秋",
-        "史铁生"
-      ],
+      "a": ["朱自清", "老舍", "刘湛秋", "史铁生"],
       "k": 1,
       "id": "q_yw_s_03",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "陈太丘与友期行中，太丘舍去的去意思是？",
@@ -90,20 +63,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "离开",
-        "前往",
-        "去除",
-        "过去"
-      ],
+      "a": ["离开", "前往", "去除", "过去"],
       "k": 0,
       "id": "q_yw_s_04",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "下列文学常识搭配错误的一项是？",
@@ -116,20 +80,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "观沧海，曹操",
-        "闻王昌龄左迁龙标遥有此寄，李白",
-        "天净沙秋思，关汉卿",
-        "诫子书，诸葛亮"
-      ],
+      "a": ["观沧海，曹操", "闻王昌龄左迁龙标遥有此寄，李白", "天净沙秋思，关汉卿", "诫子书，诸葛亮"],
       "k": 2,
       "id": "q_yw_s_05",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "论语十二章中，温故而知新的故意思是？",
@@ -142,20 +97,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "缘故",
-        "故意",
-        "学过的知识",
-        "旧的物品"
-      ],
+      "a": ["缘故", "故意", "学过的知识", "旧的物品"],
       "k": 2,
       "id": "q_yw_s_06",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "狼一文中，一狼洞其中的洞词类活用是？",
@@ -168,20 +114,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "名词作状语",
-        "名词作动词",
-        "动词作名词",
-        "形容词作动词"
-      ],
+      "a": ["名词作状语", "名词作动词", "动词作名词", "形容词作动词"],
       "k": 1,
       "id": "q_yw_s_07",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "皇帝的新装作者安徒生是哪国人？",
@@ -194,20 +131,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "英国",
-        "法国",
-        "丹麦",
-        "德国"
-      ],
+      "a": ["英国", "法国", "丹麦", "德国"],
       "k": 2,
       "id": "q_yw_s_08",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "从百草园到三味书屋中，美女蛇的故事的作用是？",
@@ -220,20 +148,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "说明百草园很危险",
-        "增添百草园的神秘色彩和趣味",
-        "批判封建迷信",
-        "表现长妈妈迷信"
-      ],
+      "a": ["说明百草园很危险", "增添百草园的神秘色彩和趣味", "批判封建迷信", "表现长妈妈迷信"],
       "k": 1,
       "id": "q_yw_s_09",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "下列句子中，没有语病的一项是？",
@@ -246,328 +165,181 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "通过这次活动，使我明白了团结的重要性。",
-        "能否取得好成绩，关键在于努力学习。",
-        "阅读文学名著，可以提高我们的语文素养。",
-        "我们要防止这类事故不再发生。"
-      ],
+      "a": ["通过这次活动，使我明白了团结的重要性。", "能否取得好成绩，关键在于努力学习。", "阅读文学名著，可以提高我们的语文素养。", "我们要防止这类事故不再发生。"],
       "k": 2,
       "id": "q_yw_s_10",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列词语中，括号内字读音正确的有？",
-      "type": "multiple",
+      "q": "下列词语中，括号内字读音正确的是？",
+      "type": "single",
       "difficulty": 2,
-      "tip": "A、C、D读音正确。B应为抖擞sou。",
+      "tip": "A、C、D读音正确，但本题选正确的一个，A项正确。B应为抖擞sou。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "酝酿（niang）",
-        "抖擞（shu）",
-        "粗犷（guang）",
-        "贮蓄（zhu）"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
-      ],
+      "a": ["酝酿（niang）", "抖擞（shu）", "粗犷（guang）", "贮蓄（zhu）"],
       "k": 0,
-      "id": "q_yw_m_01",
+      "id": "q_yw_m_01_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列句子中包含通假字的有？",
-      "type": "multiple",
+      "q": "下列句子中，包含通假字的一项是？",
+      "type": "single",
       "difficulty": 2,
-      "tip": "A不通否，B说通悦，D有通又。",
+      "tip": "A不通否，是通假字。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "尊君在不",
-        "不亦说乎",
-        "太丘舍去",
-        "吾十有五而志于学"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
+      "a": ["尊君在不", "太丘舍去", "温故而知新", "三人行"],
       "k": 0,
-      "id": "q_yw_m_02",
+      "id": "q_yw_m_02_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列关于世说新语二则的理解，正确的有？",
-      "type": "multiple",
+      "q": "下列关于世说新语二则的理解，错误的是？",
+      "type": "single",
       "difficulty": 3,
-      "tip": "A、B、D正确。友人下车说明已知错。",
+      "tip": "友人下车拉元方说明他已知错，C项错误。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "咏雪中谢道韫的比喻比撒盐空中更好。",
-        "陈太丘与友期行中元方从信和礼两方面反驳友人。",
-        "陈太丘与友期行中友人下车后依然不知错。",
-        "元方入门不顾表现了他率真、爱憎分明的性格。"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
-      "k": 0,
-      "id": "q_yw_m_03",
+      "a": ["咏雪中谢道韫的比喻比撒盐空中更好。", "陈太丘与友期行中元方从信和礼两方面反驳友人。", "陈太丘与友期行中友人下车后依然不知错。", "元方入门不顾表现了他率真、爱憎分明的性格。"],
+      "k": 2,
+      "id": "q_yw_m_03_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列对春结尾三个比喻句的理解，正确的有？",
-      "type": "multiple",
+      "q": "下列对春结尾三个比喻句的理解，正确的是？",
+      "type": "single",
       "difficulty": 3,
-      "tip": "分别突出了春天的新、美、力。",
+      "tip": "结尾把春天比作刚落地的娃娃，突出春天的新。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "把春天比作娃娃，突出春天的新",
-        "把春天比作小姑娘，突出春天的美",
-        "把春天比作青年，突出春天的力",
-        "这三个比喻运用了夸张的修辞手法"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        2
-      ],
+      "a": ["把春天比作娃娃，突出春天的新", "把春天比作小姑娘，突出春天的力", "把春天比作青年，突出春天的美", "这三个比喻运用了夸张的修辞手法"],
       "k": 0,
-      "id": "q_yw_m_04",
+      "id": "q_yw_m_04_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列句子中，属于名词作动词的有？",
-      "type": "multiple",
+      "q": "下列句子中，属于名词作动词的是？",
+      "type": "single",
       "difficulty": 3,
-      "tip": "饭、雨、洞均为名词作动词。",
+      "tip": "饭名词作动词，指吃饭。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "饭疏食，饮水",
-        "天雨墙坏",
-        "温故而知新",
-        "一狼洞其中"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
+      "a": ["饭疏食，饮水", "温故而知新", "天雨墙坏", "一狼洞其中"],
       "k": 0,
-      "id": "q_yw_m_05",
+      "id": "q_yw_m_05_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列文学常识搭配正确的有？",
-      "type": "multiple",
+      "q": "下列文学常识搭配错误的是？",
+      "type": "single",
       "difficulty": 2,
-      "tip": "A、B、C正确。D天净沙秋思作者是马致远。",
+      "tip": "D天净沙秋思作者是马致远。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "济南的冬天，老舍",
-        "观沧海，曹操",
-        "闻王昌龄左迁龙标遥有此寄，李白",
-        "天净沙秋思，关汉卿"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        2
-      ],
-      "k": 0,
-      "id": "q_yw_m_06",
+      "a": ["济南的冬天，老舍", "观沧海，曹操", "闻王昌龄左迁龙标遥有此寄，李白", "天净沙秋思，关汉卿"],
+      "k": 3,
+      "id": "q_yw_m_06_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列关于朝花夕拾的内容，表述正确的有？",
-      "type": "multiple",
+      "q": "下列关于朝花夕拾的内容，表述错误的是？",
+      "type": "single",
       "difficulty": 3,
-      "tip": "A、B、D正确。C藤野先生是日本老师。",
+      "tip": "C藤野先生是日本的老师。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "从百草园到三味书屋表现儿童热爱自然、追求自由的心理。",
-        "阿长与山海经中，阿长给鲁迅买来了山海经。",
-        "藤野先生回忆了鲁迅在南京求学时的老师。",
-        "狗猫鼠中，隐鼠是阿长害死的。"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
-      "k": 0,
-      "id": "q_yw_m_07",
+      "a": ["从百草园到三味书屋表现儿童热爱自然、追求自由的心理。", "阿长与山海经中，阿长给鲁迅买来了山海经。", "藤野先生回忆了鲁迅在南京求学时的老师。", "狗猫鼠中，隐鼠是阿长害死的。"],
+      "k": 2,
+      "id": "q_yw_m_07_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列句子中，括号内词属于名词作状语的有？",
-      "type": "multiple",
+      "q": "下列句子中，括号内词属于名词作状语的是？",
+      "type": "single",
       "difficulty": 3,
-      "tip": "犬名词作状语，像狗一样。其余为名词作动词。",
+      "tip": "犬名词作状语，像狗一样。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "饭疏食（饭）",
-        "其一犬坐于前（犬）",
-        "恐前后受其敌（敌）",
-        "一狼洞其中（洞）"
-      ],
-      "correctIndices": [
-        1
-      ],
-      "k": 0,
-      "id": "q_yw_m_08",
+      "a": ["饭疏食（饭）", "其一犬坐于前（犬）", "恐前后受其敌（敌）", "一狼洞其中（洞）"],
+      "k": 1,
+      "id": "q_yw_m_08_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列对春和济南的冬天写景手法的分析，正确的有？",
-      "type": "multiple",
+      "q": "下列对春和济南的冬天写景手法的分析，错误的是？",
+      "type": "single",
       "difficulty": 3,
-      "tip": "A、B、D正确。春未写雪景。",
+      "tip": "C错误，春未写雪景。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "春运用了以动写静的手法",
-        "济南的冬天把济南比作小摇篮",
-        "两篇文章都详细描写了雪景",
-        "两篇文章都做到了情景交融"
-      ],
-      "correctIndices": [
-        0,
-        1,
-        3
-      ],
-      "k": 0,
-      "id": "q_yw_m_09",
+      "a": ["春运用了以动写静的手法", "济南的冬天把济南比作小摇篮", "两篇文章都详细描写了雪景", "两篇文章都做到了情景交融"],
+      "k": 2,
+      "id": "q_yw_m_09_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "q": "下列关于西游记的表述，正确的有？",
-      "type": "multiple",
+      "q": "下列关于西游记的表述，错误的是？",
+      "type": "single",
       "difficulty": 3,
-      "tip": "A、C、D正确。作者是明代吴承恩。",
+      "tip": "B错误，作者是明代吴承恩。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "西游记是神魔小说",
-        "作者是清代吴承恩",
-        "孙悟空是从石头里蹦出来的",
-        "猪八戒原是天蓬元帅"
-      ],
-      "correctIndices": [
-        0,
-        2,
-        3
-      ],
-      "k": 0,
-      "id": "q_yw_m_10",
+      "a": ["西游记是神魔小说", "作者是清代吴承恩", "孙悟空是从石头里蹦出来的", "猪八戒原是天蓬元帅"],
+      "k": 1,
+      "id": "q_yw_m_10_alt",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "天净沙秋思是一首宋词。",
@@ -580,18 +352,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 1,
       "id": "q_yw_b_01",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "尊君是对别人父亲的尊称，家君是对自己父亲的谦称。",
@@ -604,18 +369,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 0,
       "id": "q_yw_b_02",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "鲁迅，原名周树人，阿长与山海经出自他的散文集朝花夕拾。",
@@ -628,18 +386,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 0,
       "id": "q_yw_b_03",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "纪念白求恩的作者是朱德。",
@@ -652,18 +403,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 1,
       "id": "q_yw_b_04",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "诫子书中非淡泊无以明志的下一句是非宁静无以致远。",
@@ -676,18 +420,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 0,
       "id": "q_yw_b_05",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "在狼中，屠户最终战胜狼，告诉我们对待恶势力要敢于斗争、善于斗争。",
@@ -700,18 +437,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 0,
       "id": "q_yw_b_06",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "皇帝的新装中，让一个孩子说出真话，其用意是以童真反衬成人虚伪。",
@@ -724,18 +454,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 0,
       "id": "q_yw_b_07",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "散步中，发生了分歧，母亲要走大路，儿子要走小路。",
@@ -748,18 +471,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 1,
       "id": "q_yw_b_08",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "论语是儒家经典，其编纂体例是纪传体。",
@@ -772,18 +488,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 1,
       "id": "q_yw_b_09",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "天上的街市中，诗人想象牛郎织女过着自由幸福的生活，这与当时黑暗的现实形成对比。",
@@ -796,18 +505,11 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "a": [
-        "正确",
-        "错误"
-      ],
+      "a": ["正确", "错误"],
       "k": 0,
       "id": "q_yw_b_10",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "论语十二章中，阐述学习与思考辩证关系的句子是学而不思则罔，下一句是什么？",
@@ -820,18 +522,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "思而不学则殆"
-      ],
+      "answers": ["思而不学则殆"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_01",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "诫子书中，静以修身的下一句是什么？",
@@ -844,18 +540,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "俭以养德"
-      ],
+      "answers": ["俭以养德"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_02",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "次北固山下中，海日生残夜的下一句是什么？",
@@ -868,18 +558,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "江春入旧年"
-      ],
+      "answers": ["江春入旧年"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_03",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "天净沙秋思中，夕阳西下的下一句是什么？",
@@ -892,18 +576,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "断肠人在天涯"
-      ],
+      "answers": ["断肠人在天涯"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_04",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "夜雨寄北中，何当共剪西窗烛的下一句是什么？",
@@ -916,18 +594,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "却话巴山夜雨时"
-      ],
+      "answers": ["却话巴山夜雨时"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_05",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "观沧海中，水何澹澹的下一句是什么？",
@@ -940,18 +612,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "山岛竦峙"
-      ],
+      "answers": ["山岛竦峙"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_06",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "世说新语中，未若柳絮因风起，这句使用了什么修辞手法？",
@@ -964,18 +630,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "比喻"
-      ],
+      "answers": ["比喻"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_07",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "从百草园到三味书屋中，鲁迅在三味书屋的先生叫什么名字？",
@@ -988,19 +648,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "寿镜吾",
-        "寿镜吾先生"
-      ],
+      "answers": ["寿镜吾", "寿镜吾先生"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_08",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "动物笑谈的作者康拉德劳伦兹是哪个国家的动物行为学家？",
@@ -1013,18 +666,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "奥地利"
-      ],
+      "answers": ["奥地利"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_09",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
       "q": "穿井得一人选自哪部著作？",
@@ -1037,18 +684,12 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": [
-        "吕氏春秋"
-      ],
+      "answers": ["吕氏春秋"],
       "a": [],
       "k": 0,
       "id": "q_yw_t_10",
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0
-      }
+      "stats": { "presented": 0, "answered": 0, "correct": 0 }
     }
   ]
 }
