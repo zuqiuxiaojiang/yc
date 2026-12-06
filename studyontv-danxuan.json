@@ -2,19 +2,33 @@
   "version": 2,
   "items": [
     {
-      "q": "单选题",
+      "q": "《纪念白求恩》的作者是（ ）",
       "type": "single",
       "difficulty": 1,
-      "subject": "科目",
-      "level": "年级",
+      "tip": "解析：毛泽东于1939年写下此文，悼念国际主义战士白求恩。",
+      "subject": "语文",
+      "level": "七年级上册",
+      "bank": "七年级上册统编人教版语文基础题库",
+      "image": "",
+      "images": [],
+      "audio": "",
+      "listen": "",
+      "language": "zh-CN",
       "a": [
-        "啊",
-        "本",
-        "从",
-        "的"
+        "毛泽东",
+        "周恩来",
+        "朱德",
+        "邓小平"
       ],
       "k": 0,
+      "id": "q_8b6c8c23-af6e-4f88-81bd-f4f859566fcb",
       "enabled": true,
-    }
+      "stats": {
+        "presented": 0,
+        "answered": 0,
+        "correct": 0,
+        "lastCorrect": null
+      }
+    },
   ]
 }
