@@ -8,13 +8,13 @@
       "subject": "科目",
       "level": "年级",
       "a": [
-        "a",
-        "b",
-        "c",
-        "d"
+        "啊",
+        "本",
+        "从",
+        "的"
       ],
       "k": 0,
-      "enabled": true,
+      "enabled": true
     }
   ]
 }
