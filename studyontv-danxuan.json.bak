@@ -2,10 +2,10 @@
   "version": 2,
   "items": [
     {
-      "q": "鲁迅原名周树人。",
+      "q": "纪念白求恩的作者是朱德。",
       "type": "boolean",
-      "difficulty": 1,
-      "tip": "正确。",
+      "difficulty": 2,
+      "tip": "错误，作者是毛泽东。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "测试库",
@@ -13,8 +13,8 @@
       "audio": "",
       "language": "zh-CN",
       "a": ["正确", "错误"],
-      "k": 0,
-      "id": "q_test_27_a",
+      "k": 1,
+      "id": "q_test_28_a",
       "enabled": true,
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     }
