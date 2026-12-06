@@ -16,12 +16,6 @@
       ],
       "k": 0,
       "enabled": true,
-      "stats": {
-        "presented": 0,
-        "answered": 0,
-        "correct": 0,
-        "lastCorrect": null
-      }
     }
   ]
 }
