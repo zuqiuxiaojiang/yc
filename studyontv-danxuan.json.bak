@@ -2,11 +2,11 @@
   "version": 2,
   "items": [
     {
-      "q": "纪念白求恩的作者是",
+      "q": "单选题",
       "type": "single",
       "difficulty": 1,
       "subject": "语文",
-      "level": "七年级上册",
+      "level": "年级",
       "image": "",
       "images": [],
       "audio": "",
