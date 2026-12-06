@@ -2,11 +2,11 @@
   "version": 2,
   "items": [
     {
-      "id": "q_yw_single_01",
-      "q": "春的作者是？",
+      "id": "q_yw_s_01",
+      "q": "春的作者是谁？",
       "type": "single",
       "difficulty": 1,
-      "tip": "朱自清，现代散文家，春是其写景散文代表作。",
+      "tip": "朱自清，现代散文家。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -19,11 +19,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_02",
+      "id": "q_yw_s_02",
       "q": "下列词语中，没有错别字的一项是？",
       "type": "single",
       "difficulty": 2,
-      "tip": "A项应为花枝招展，B项应为呼朋引伴，D项应为各得其所。C项完全正确。",
+      "tip": "A应为花枝招展，B应为呼朋引伴，D应为各得其所。C正确。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -36,11 +36,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_03",
-      "q": "济南的冬天的作者是？",
+      "id": "q_yw_s_03",
+      "q": "济南的冬天的作者是谁？",
       "type": "single",
       "difficulty": 1,
-      "tip": "老舍，原名舒庆春，字舍予。",
+      "tip": "老舍，原名舒庆春。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -53,11 +53,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_04",
+      "id": "q_yw_s_04",
       "q": "陈太丘与友期行中，太丘舍去的去意思是？",
       "type": "single",
       "difficulty": 2,
-      "tip": "古汉语中去多为离开的意思，不是前往。",
+      "tip": "古汉语中去多为离开的意思。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -70,11 +70,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_05",
+      "id": "q_yw_s_05",
       "q": "下列文学常识搭配错误的一项是？",
       "type": "single",
       "difficulty": 2,
-      "tip": "天净沙秋思是元代马致远的作品，不是关汉卿的。",
+      "tip": "天净沙秋思是马致远的作品。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -87,11 +87,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_06",
+      "id": "q_yw_s_06",
       "q": "论语十二章中，温故而知新的故意思是？",
       "type": "single",
       "difficulty": 2,
-      "tip": "故指学过的知识，旧的知识。",
+      "tip": "故指学过的旧知识。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -104,11 +104,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_07",
+      "id": "q_yw_s_07",
       "q": "狼一文中，一狼洞其中的洞词类活用是？",
       "type": "single",
       "difficulty": 3,
-      "tip": "洞本为名词，此处活用为动词，意为打洞。",
+      "tip": "洞活用为动词，意为打洞。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -121,11 +121,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_08",
+      "id": "q_yw_s_08",
       "q": "皇帝的新装作者安徒生是哪国人？",
       "type": "single",
       "difficulty": 1,
-      "tip": "安徒生，丹麦童话作家。",
+      "tip": "安徒生是丹麦人。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -138,11 +138,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_09",
+      "id": "q_yw_s_09",
       "q": "从百草园到三味书屋中，美女蛇的故事的作用是？",
       "type": "single",
       "difficulty": 3,
-      "tip": "美女蛇的故事给百草园增添了神秘色彩，符合儿童的好奇心理。",
+      "tip": "增添了神秘色彩和趣味。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -155,11 +155,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_single_10",
+      "id": "q_yw_s_10",
       "q": "下列句子中，没有语病的一项是？",
       "type": "single",
       "difficulty": 3,
-      "tip": "A项缺少主语，B项两面对一面，D项防止和不再否定不当。C项正确。",
+      "tip": "A缺主语，B两面对一面，D否定不当。C正确。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -172,11 +172,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_01",
-      "q": "下列词语中，加点字（括号内字）读音正确的有？",
+      "id": "q_yw_m_01",
+      "q": "下列词语中，括号内字读音正确的有？",
       "type": "multiple",
       "difficulty": 2,
-      "tip": "A项酝酿niang正确，C项粗犷guang正确，D项贮蓄zhu正确。B项应为抖擞sou。",
+      "tip": "A、C、D读音正确。B应为抖擞sou。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -190,11 +190,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_02",
+      "id": "q_yw_m_02",
       "q": "下列句子中包含通假字的有？",
       "type": "multiple",
       "difficulty": 2,
-      "tip": "A项不通否，B项说通悦，D项有通又。C项无通假。",
+      "tip": "A不通否，B说通悦，D有通又。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -208,11 +208,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_03",
+      "id": "q_yw_m_03",
       "q": "下列关于世说新语二则的理解，正确的有？",
       "type": "multiple",
       "difficulty": 3,
-      "tip": "A项正确，B项正确。C项错误，友人下车拉元方说明他知错了。D项正确。",
+      "tip": "A、B、D正确。友人下车说明已知错。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -226,11 +226,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_04",
+      "id": "q_yw_m_04",
       "q": "下列对春结尾三个比喻句的理解，正确的有？",
       "type": "multiple",
       "difficulty": 3,
-      "tip": "结尾把春天比作刚落地的娃娃、小姑娘、健壮的青年，分别突出了春天的新、美、力。",
+      "tip": "分别突出了春天的新、美、力。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -244,11 +244,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_05",
+      "id": "q_yw_m_05",
       "q": "下列句子中，属于名词作动词的有？",
       "type": "multiple",
       "difficulty": 3,
-      "tip": "A项饭名词作动词，吃饭；B项雨名词作动词，下雨；D项洞名词作动词，打洞。C项无词类活用。",
+      "tip": "饭、雨、洞均为名词作动词。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -262,11 +262,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_06",
+      "id": "q_yw_m_06",
       "q": "下列文学常识搭配正确的有？",
       "type": "multiple",
       "difficulty": 2,
-      "tip": "A正确，B正确，C正确。D项天净沙秋思作者是马致远，不是关汉卿。",
+      "tip": "A、B、C正确。D天净沙秋思作者是马致远。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -280,11 +280,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_07",
+      "id": "q_yw_m_07",
       "q": "下列关于朝花夕拾的内容，表述正确的有？",
       "type": "multiple",
       "difficulty": 3,
-      "tip": "A项正确，B项正确。C项错误，藤野先生写的是日本留学经历。D项正确，隐鼠是阿长害死的。",
+      "tip": "A、B、D正确。C藤野先生是日本老师。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -298,11 +298,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_08",
-      "q": "下列句子中，加点词（括号内）的词类活用现象属于名词作状语的有？",
+      "id": "q_yw_m_08",
+      "q": "下列句子中，括号内词属于名词作状语的有？",
       "type": "multiple",
       "difficulty": 3,
-      "tip": "B项犬名词作状语，像狗一样。A项饭、C项敌、D项洞均为名词作动词。",
+      "tip": "犬名词作状语，像狗一样。其余为名词作动词。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -316,11 +316,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_09",
+      "id": "q_yw_m_09",
       "q": "下列对春和济南的冬天写景手法的分析，正确的有？",
       "type": "multiple",
       "difficulty": 3,
-      "tip": "A正确；B正确，两篇都运用了比喻和拟人；C错误，春没有写雪景；D正确，都融情于景。",
+      "tip": "A、B、D正确。春未写雪景。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -334,11 +334,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_multiple_10",
+      "id": "q_yw_m_10",
       "q": "下列关于西游记的表述，正确的有？",
       "type": "multiple",
       "difficulty": 3,
-      "tip": "A正确；B错误，作者是明代吴承恩；C正确；D正确。",
+      "tip": "A、C、D正确。作者是明代吴承恩。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -352,11 +352,11 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_01",
+      "id": "q_yw_b_01",
       "q": "天净沙秋思是一首宋词。",
       "type": "boolean",
       "difficulty": 2,
-      "tip": "错误，这是一首元曲（散曲）。",
+      "tip": "错误，这是一首元曲。",
       "subject": "语文",
       "level": "七年级上册",
       "bank": "七年级上册统编人教版语文基础题库",
@@ -369,7 +369,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_02",
+      "id": "q_yw_b_02",
       "q": "尊君是对别人父亲的尊称，家君是对自己父亲的谦称。",
       "type": "boolean",
       "difficulty": 2,
@@ -386,8 +386,8 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_03",
-      "q": "鲁迅，原名周树人，字豫才，阿长与山海经出自他的散文集朝花夕拾。",
+      "id": "q_yw_b_03",
+      "q": "鲁迅，原名周树人，阿长与山海经出自他的散文集朝花夕拾。",
       "type": "boolean",
       "difficulty": 1,
       "tip": "正确。",
@@ -403,7 +403,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_04",
+      "id": "q_yw_b_04",
       "q": "纪念白求恩的作者是朱德。",
       "type": "boolean",
       "difficulty": 2,
@@ -420,7 +420,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_05",
+      "id": "q_yw_b_05",
       "q": "诫子书中非淡泊无以明志的下一句是非宁静无以致远。",
       "type": "boolean",
       "difficulty": 2,
@@ -437,7 +437,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_06",
+      "id": "q_yw_b_06",
       "q": "在狼中，屠户最终战胜狼，告诉我们对待恶势力要敢于斗争、善于斗争。",
       "type": "boolean",
       "difficulty": 3,
@@ -454,7 +454,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_07",
+      "id": "q_yw_b_07",
       "q": "皇帝的新装中，让一个孩子说出真话，其用意是以童真反衬成人虚伪。",
       "type": "boolean",
       "difficulty": 3,
@@ -471,7 +471,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_08",
+      "id": "q_yw_b_08",
       "q": "散步中，发生了分歧，母亲要走大路，儿子要走小路。",
       "type": "boolean",
       "difficulty": 2,
@@ -488,7 +488,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_09",
+      "id": "q_yw_b_09",
       "q": "论语是儒家经典，其编纂体例是纪传体。",
       "type": "boolean",
       "difficulty": 2,
@@ -505,7 +505,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_boolean_10",
+      "id": "q_yw_b_10",
       "q": "天上的街市中，诗人想象牛郎织女过着自由幸福的生活，这与当时黑暗的现实形成对比。",
       "type": "boolean",
       "difficulty": 3,
@@ -522,7 +522,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_01",
+      "id": "q_yw_t_01",
       "q": "论语十二章中，阐述学习与思考辩证关系的句子是学而不思则罔，下一句是什么？",
       "type": "text",
       "difficulty": 2,
@@ -540,7 +540,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_02",
+      "id": "q_yw_t_02",
       "q": "诫子书中，静以修身的下一句是什么？",
       "type": "text",
       "difficulty": 2,
@@ -558,7 +558,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_03",
+      "id": "q_yw_t_03",
       "q": "次北固山下中，海日生残夜的下一句是什么？",
       "type": "text",
       "difficulty": 2,
@@ -576,7 +576,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_04",
+      "id": "q_yw_t_04",
       "q": "天净沙秋思中，夕阳西下的下一句是什么？",
       "type": "text",
       "difficulty": 2,
@@ -594,7 +594,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_05",
+      "id": "q_yw_t_05",
       "q": "夜雨寄北中，何当共剪西窗烛的下一句是什么？",
       "type": "text",
       "difficulty": 2,
@@ -612,7 +612,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_06",
+      "id": "q_yw_t_06",
       "q": "观沧海中，水何澹澹的下一句是什么？",
       "type": "text",
       "difficulty": 2,
@@ -630,7 +630,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_07",
+      "id": "q_yw_t_07",
       "q": "世说新语中，未若柳絮因风起，这句使用了什么修辞手法？",
       "type": "text",
       "difficulty": 2,
@@ -641,14 +641,14 @@
       "image": "",
       "audio": "",
       "language": "zh-CN",
-      "answers": ["比喻", "比拟"],
+      "answers": ["比喻"],
       "a": [],
       "k": 0,
       "enabled": true,
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_08",
+      "id": "q_yw_t_08",
       "q": "从百草园到三味书屋中，鲁迅在三味书屋的先生叫什么名字？",
       "type": "text",
       "difficulty": 2,
@@ -666,7 +666,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_09",
+      "id": "q_yw_t_09",
       "q": "动物笑谈的作者康拉德劳伦兹是哪个国家的动物行为学家？",
       "type": "text",
       "difficulty": 2,
@@ -684,7 +684,7 @@
       "stats": { "presented": 0, "answered": 0, "correct": 0 }
     },
     {
-      "id": "q_yw_text_10",
+      "id": "q_yw_t_10",
       "q": "穿井得一人选自哪部著作？",
       "type": "text",
       "difficulty": 2,
